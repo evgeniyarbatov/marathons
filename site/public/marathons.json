@@ -57,9 +57,9 @@
   },
   {
     "City":"Athina",
-    "People Count":5,
-    "Country Count":3,
-    "Men":5.0,
+    "People Count":8,
+    "Country Count":4,
+    "Men":8.0,
     "Women":null,
     "Country":"gr"
   },
@@ -568,6 +568,14 @@
     "Country":"pl"
   },
   {
+    "City":"Den Haag",
+    "People Count":4,
+    "Country Count":2,
+    "Men":3.0,
+    "Women":1.0,
+    "Country":"nl"
+  },
+  {
     "City":"Dhaka",
     "People Count":4,
     "Country Count":2,
@@ -760,6 +768,14 @@
     "Country":"cn"
   },
   {
+    "City":"Florence",
+    "People Count":5,
+    "Country Count":2,
+    "Men":3.0,
+    "Women":2.0,
+    "Country":"it"
+  },
+  {
     "City":"Frankfurt",
     "People Count":317,
     "Country Count":31,
@@ -912,6 +928,14 @@
     "Country":"kr"
   },
   {
+    "City":"Ha Long",
+    "People Count":1,
+    "Country Count":1,
+    "Men":1.0,
+    "Women":null,
+    "Country":"ls"
+  },
+  {
     "City":"Hamburg",
     "People Count":289,
     "Country Count":42,
@@ -929,10 +953,10 @@
   },
   {
     "City":"Hangzhou",
-    "People Count":51,
+    "People Count":54,
     "Country Count":6,
-    "Men":33.0,
-    "Women":18.0,
+    "Men":34.0,
+    "Women":20.0,
     "Country":"cn"
   },
   {
@@ -1041,18 +1065,26 @@
   },
   {
     "City":"Incheon",
-    "People Count":10,
+    "People Count":24,
     "Country Count":5,
-    "Men":null,
-    "Women":10.0,
+    "Men":8.0,
+    "Women":16.0,
     "Country":"kr"
   },
   {
+    "City":"Indianapolis",
+    "People Count":3,
+    "Country Count":1,
+    "Men":1.0,
+    "Women":2.0,
+    "Country":"us"
+  },
+  {
     "City":"Istanbul",
-    "People Count":71,
+    "People Count":84,
     "Country Count":6,
-    "Men":31.0,
-    "Women":40.0,
+    "Men":38.0,
+    "Women":46.0,
     "Country":"tr"
   },
   {
@@ -1153,10 +1185,10 @@
   },
   {
     "City":"Kobe",
-    "People Count":8,
-    "Country Count":4,
-    "Men":5.0,
-    "Women":3.0,
+    "People Count":13,
+    "Country Count":5,
+    "Men":7.0,
+    "Women":6.0,
     "Country":"jp"
   },
   {
@@ -1248,6 +1280,14 @@
     "Country":"dk"
   },
   {
+    "City":"La Baule",
+    "People Count":3,
+    "Country Count":2,
+    "Men":2.0,
+    "Women":1.0,
+    "Country":"fr"
+  },
+  {
     "City":"La Cartuja",
     "People Count":11,
     "Country Count":7,
@@ -1265,9 +1305,9 @@
   },
   {
     "City":"La Rochelle",
-    "People Count":35,
+    "People Count":38,
     "Country Count":3,
-    "Men":26.0,
+    "Men":29.0,
     "Women":9.0,
     "Country":"fr"
   },
@@ -1584,6 +1624,14 @@
     "Country":"ca"
   },
   {
+    "City":"Monumento De Santiago",
+    "People Count":1,
+    "Country Count":1,
+    "Men":1.0,
+    "Women":null,
+    "Country":"es"
+  },
+  {
     "City":"Moskva",
     "People Count":20,
     "Country Count":5,
@@ -1609,10 +1657,10 @@
   },
   {
     "City":"M\u00e1laga",
-    "People Count":50,
-    "Country Count":8,
-    "Men":33.0,
-    "Women":17.0,
+    "People Count":61,
+    "Country Count":9,
+    "Men":39.0,
+    "Women":22.0,
     "Country":"es"
   },
   {
@@ -1665,10 +1713,10 @@
   },
   {
     "City":"Nanjing",
-    "People Count":18,
+    "People Count":28,
     "Country Count":3,
-    "Men":7.0,
-    "Women":11.0,
+    "Men":11.0,
+    "Women":17.0,
     "Country":"cn"
   },
   {
@@ -1721,10 +1769,10 @@
   },
   {
     "City":"New York",
-    "People Count":148,
-    "Country Count":30,
-    "Men":73.0,
-    "Women":75.0,
+    "People Count":170,
+    "Country Count":33,
+    "Men":86.0,
+    "Women":84.0,
     "Country":"us"
   },
   {
@@ -1913,10 +1961,10 @@
   },
   {
     "City":"Philadelphia",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
+    "People Count":3,
+    "Country Count":2,
+    "Men":1.0,
+    "Women":2.0,
     "Country":"us"
   },
   {
@@ -1945,10 +1993,10 @@
   },
   {
     "City":"Porto",
-    "People Count":31,
+    "People Count":36,
     "Country Count":4,
-    "Men":21.0,
-    "Women":10.0,
+    "Men":25.0,
+    "Women":11.0,
     "Country":"pt"
   },
   {
@@ -2049,9 +2097,9 @@
   },
   {
     "City":"Ravenna",
-    "People Count":7,
-    "Country Count":3,
-    "Men":4.0,
+    "People Count":11,
+    "Country Count":4,
+    "Men":8.0,
     "Women":3.0,
     "Country":"it"
   },
@@ -2225,10 +2273,10 @@
   },
   {
     "City":"Seoul",
-    "People Count":317,
+    "People Count":320,
     "Country Count":29,
-    "Men":246.0,
-    "Women":71.0,
+    "Men":250.0,
+    "Women":70.0,
     "Country":"kr"
   },
   {
@@ -2241,10 +2289,10 @@
   },
   {
     "City":"Shanghai",
-    "People Count":118,
+    "People Count":117,
     "Country Count":13,
     "Men":68.0,
-    "Women":50.0,
+    "Women":49.0,
     "Country":"cn"
   },
   {
@@ -2593,10 +2641,10 @@
   },
   {
     "City":"Verona",
-    "People Count":5,
+    "People Count":6,
     "Country Count":2,
     "Men":4.0,
-    "Women":1.0,
+    "Women":2.0,
     "Country":"it"
   },
   {

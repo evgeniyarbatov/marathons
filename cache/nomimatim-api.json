@@ -10006,5 +10006,191 @@
       "2.9679677",
       "3.1257250"
     ]
+  },
+  "Den Haag": {
+    "place_id": 157084464,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 192736,
+    "lat": "52.0749456",
+    "lon": "4.2696802",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 14,
+    "importance": 0.7375442638260601,
+    "addresstype": "municipality",
+    "name": "The Hague",
+    "display_name": "The Hague, South Holland, Netherlands",
+    "address": {
+      "municipality": "The Hague",
+      "state": "South Holland",
+      "ISO3166-2-lvl4": "NL-ZH",
+      "region": "Netherlands",
+      "country": "Netherlands",
+      "country_code": "nl"
+    },
+    "boundingbox": [
+      "52.0148485",
+      "52.1350362",
+      "4.1849984",
+      "4.4224897"
+    ]
+  },
+  "Florence": {
+    "place_id": 81549729,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 42602,
+    "lat": "43.7697955",
+    "lon": "11.2556404",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "importance": 0.7721083386731102,
+    "addresstype": "city",
+    "name": "Florence",
+    "display_name": "Florence, Tuscany, Italy",
+    "address": {
+      "city": "Florence",
+      "county": "Florence",
+      "ISO3166-2-lvl6": "IT-FI",
+      "state": "Tuscany",
+      "ISO3166-2-lvl4": "IT-52",
+      "country": "Italy",
+      "country_code": "it"
+    },
+    "boundingbox": [
+      "43.7258716",
+      "43.8354631",
+      "11.1497598",
+      "11.3389044"
+    ]
+  },
+  "Ha Long": {
+    "place_id": 35544917,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3639887038,
+    "lat": "-29.5045316",
+    "lon": "28.2711569",
+    "class": "place",
+    "type": "village",
+    "place_rank": 19,
+    "importance": 0.14670416800183103,
+    "addresstype": "village",
+    "name": "Ha Long",
+    "display_name": "Ha Long, Thaba-Tseka District, Lesotho",
+    "address": {
+      "village": "Ha Long",
+      "state": "Thaba-Tseka District",
+      "ISO3166-2-lvl5": "LS-K",
+      "country": "Lesotho",
+      "country_code": "ls"
+    },
+    "boundingbox": [
+      "-29.5245316",
+      "-29.4845316",
+      "28.2511569",
+      "28.2911569"
+    ]
+  },
+  "Indianapolis": {
+    "place_id": 335905111,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 18438530,
+    "lat": "39.7683331",
+    "lon": "-86.1583502",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "importance": 0.6963697172533114,
+    "addresstype": "city",
+    "name": "Indianapolis",
+    "display_name": "Indianapolis, Center Township, Marion County, Indiana, United States",
+    "address": {
+      "city": "Indianapolis",
+      "municipality": "Center Township",
+      "county": "Marion County",
+      "state": "Indiana",
+      "ISO3166-2-lvl4": "US-IN",
+      "country": "United States",
+      "country_code": "us"
+    },
+    "boundingbox": [
+      "39.6321626",
+      "39.9275253",
+      "-86.3281207",
+      "-85.9380401"
+    ]
+  },
+  "La Baule": {
+    "place_id": 286620390,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 20842,
+    "lat": "47.2843726",
+    "lon": "-2.3951595",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "importance": 0.5380582956255238,
+    "addresstype": "town",
+    "name": "La Baule-Escoublac",
+    "display_name": "La Baule-Escoublac, Saint-Nazaire, Loire-Atlantique, Pays de la Loire, Metropolitan France, 44500, France",
+    "address": {
+      "town": "La Baule-Escoublac",
+      "municipality": "Saint-Nazaire",
+      "county": "Loire-Atlantique",
+      "ISO3166-2-lvl6": "FR-44",
+      "state": "Pays de la Loire",
+      "ISO3166-2-lvl4": "FR-PDL",
+      "region": "Metropolitan France",
+      "postcode": "44500",
+      "country": "France",
+      "country_code": "fr"
+    },
+    "boundingbox": [
+      "47.2680497",
+      "47.3168635",
+      "-2.4276601",
+      "-2.2969499"
+    ]
+  },
+  "Monumento De Santiago": {
+    "place_id": 293000464,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 992923333,
+    "lat": "37.5982034",
+    "lon": "-0.9858073",
+    "class": "historic",
+    "type": "monument",
+    "place_rank": 30,
+    "importance": 0.1679799034751623,
+    "addresstype": "historic",
+    "name": "Monument to the Heroes of Cavite and Santiago de Cuba",
+    "display_name": "Monument to the Heroes of Cavite and Santiago de Cuba, Plaza de los Héroes de Cavite, Casco Antiguo, Cartagena Casco, Cartagena, Campo de Cartagena y Mar Menor, Region of Murcia, 30201, Spain",
+    "address": {
+      "historic": "Monument to the Heroes of Cavite and Santiago de Cuba",
+      "road": "Plaza de los Héroes de Cavite",
+      "neighbourhood": "Casco Antiguo",
+      "city_district": "Cartagena Casco",
+      "city": "Cartagena",
+      "county": "Campo de Cartagena y Mar Menor",
+      "province": "Region of Murcia",
+      "ISO3166-2-lvl6": "ES-MU",
+      "state": "Region of Murcia",
+      "ISO3166-2-lvl4": "ES-MC",
+      "postcode": "30201",
+      "country": "Spain",
+      "country_code": "es"
+    },
+    "boundingbox": [
+      "37.5981632",
+      "37.5982444",
+      "-0.9858577",
+      "-0.9857570"
+    ]
   }
 }
