@@ -16,7 +16,7 @@ data: setup
 	@uv run kaggle datasets download --force --unzip -p $(DATA_DIR) $(KAGGLE_DATASET)
 
 metadata: setup
-	@uv run python scripts/metadata.py $(DATA_DIR)/marathon.csv $(PUBLIC_DIR)/marathons.json $(PUBLIC_DIR)/best_times.json $(PUBLIC_DIR)/latest_times.json
+	@uv run python scripts/metadata.py $(DATA_DIR)/marathon.csv $(PUBLIC_DIR)
 
 links: setup
 	@uv run python scripts/links.py $(PUBLIC_DIR)/latest_times.json $(PUBLIC_DIR)/best_times.json $(PUBLIC_DIR)/links.json
@@ -34,7 +34,7 @@ help:
 	@echo "setup     - uv sync deps into .venv"
 	@echo "lock      - refresh uv.lock"
 	@echo "data      - download and unzip Kaggle dataset"
-	@echo "metadata  - build marathons/best_times/latest_times JSON"
+	@echo "metadata  - build the JSON files the site reads"
 	@echo "links     - build links.json"
 	@echo "test      - run unit tests"
 	@echo "run       - run site dev server"

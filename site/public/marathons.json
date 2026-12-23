@@ -1,2850 +1,3031 @@
 [
   {
-    "City":"Abu Dhabi",
-    "People Count":70,
-    "Country Count":10,
-    "Men":39.0,
-    "Women":31.0,
-    "Country":"ae"
-  },
-  {
-    "City":"Adelaide",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"au"
-  },
-  {
-    "City":"Alexander Stadium",
-    "People Count":29,
-    "Country Count":12,
-    "Men":18.0,
-    "Women":11.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Algiers",
-    "People Count":4,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":null,
-    "Country":"dz"
-  },
-  {
-    "City":"Amsterdam",
-    "People Count":361,
-    "Country Count":37,
-    "Men":247.0,
-    "Women":114.0,
-    "Country":"nl"
-  },
-  {
-    "City":"Annecy",
-    "People Count":5,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":3.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Antwerpen",
-    "People Count":4,
-    "Country Count":3,
-    "Men":4.0,
-    "Women":null,
-    "Country":"be"
-  },
-  {
-    "City":"Athina",
-    "People Count":8,
-    "Country Count":4,
-    "Men":8.0,
-    "Women":null,
-    "Country":"gr"
-  },
-  {
-    "City":"Atlanta",
-    "People Count":15,
-    "Country Count":1,
-    "Men":7.0,
-    "Women":8.0,
-    "Country":"us"
-  },
-  {
-    "City":"Auckland",
-    "People Count":5,
-    "Country Count":4,
-    "Men":4.0,
-    "Women":1.0,
-    "Country":"nz"
-  },
-  {
-    "City":"Austin",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Autzen Complex",
-    "People Count":45,
-    "Country Count":20,
-    "Men":32.0,
-    "Women":13.0,
-    "Country":null
-  },
-  {
-    "City":"Aveiro",
-    "People Count":6,
-    "Country Count":4,
-    "Men":5.0,
-    "Women":1.0,
-    "Country":"pt"
-  },
-  {
-    "City":"Baltimore",
-    "People Count":3,
-    "Country Count":3,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Bangkok",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"th"
-  },
-  {
-    "City":"Barcelona",
-    "People Count":170,
-    "Country Count":18,
-    "Men":118.0,
-    "Women":52.0,
-    "Country":"es"
-  },
-  {
-    "City":"Beijing",
-    "People Count":190,
-    "Country Count":17,
-    "Men":111.0,
-    "Women":79.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Beirut",
-    "People Count":13,
-    "Country Count":6,
-    "Men":7.0,
-    "Women":6.0,
-    "Country":"lb"
-  },
-  {
-    "City":"Belaya Tserkov",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":null
-  },
-  {
-    "City":"Belaya Tserkva",
-    "People Count":5,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":2.0,
-    "Country":"ua"
-  },
-  {
-    "City":"Belp",
-    "People Count":3,
-    "Country Count":3,
-    "Men":null,
-    "Women":3.0,
-    "Country":"ch"
-  },
-  {
-    "City":"Bengaluru",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"in"
-  },
-  {
-    "City":"Beograd",
-    "People Count":15,
-    "Country Count":4,
-    "Men":13.0,
-    "Women":2.0,
-    "Country":"rs"
-  },
-  {
-    "City":"Beppu",
-    "People Count":59,
-    "Country Count":11,
-    "Men":59.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Berchem",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"be"
-  },
-  {
-    "City":"Berlin",
-    "People Count":513,
-    "Country Count":41,
-    "Men":299.0,
-    "Women":214.0,
-    "Country":"de"
-  },
-  {
-    "City":"Birmingham",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"gb"
-  },
-  {
-    "City":"Bloemfontein",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"za"
-  },
-  {
-    "City":"Bordeaux",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"fr"
-  },
-  {
-    "City":"Boston",
-    "People Count":14,
-    "Country Count":9,
-    "Men":11.0,
-    "Women":3.0,
-    "Country":"us"
-  },
-  {
-    "City":"Bregenz",
-    "People Count":7,
-    "Country Count":1,
-    "Men":7.0,
-    "Women":null,
-    "Country":"at"
-  },
-  {
-    "City":"Brescia",
-    "People Count":13,
-    "Country Count":2,
-    "Men":13.0,
-    "Women":null,
-    "Country":"it"
-  },
-  {
-    "City":"Brighton",
-    "People Count":10,
-    "Country Count":2,
-    "Men":8.0,
-    "Women":2.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Brisbane",
-    "People Count":6,
-    "Country Count":5,
-    "Men":6.0,
-    "Women":null,
-    "Country":"au"
-  },
-  {
-    "City":"Brussels-Leuven",
-    "People Count":16,
-    "Country Count":7,
-    "Men":9.0,
-    "Women":7.0,
-    "Country":"be"
-  },
-  {
-    "City":"Bruxelles",
-    "People Count":4,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":null,
-    "Country":"be"
-  },
-  {
-    "City":"Bucure\u015fti",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"ro"
-  },
-  {
-    "City":"Budapest",
-    "People Count":2,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":1.0,
-    "Country":"hu"
-  },
-  {
-    "City":"Buenos Aires",
-    "People Count":44,
-    "Country Count":7,
-    "Men":29.0,
-    "Women":15.0,
-    "Country":"ar"
-  },
-  {
-    "City":"Buffalo",
-    "People Count":4,
-    "Country Count":1,
-    "Men":4.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Buri Ram",
-    "People Count":13,
-    "Country Count":2,
-    "Men":8.0,
-    "Women":5.0,
-    "Country":"th"
-  },
-  {
-    "City":"Cali",
-    "People Count":7,
-    "Country Count":3,
-    "Men":5.0,
-    "Women":2.0,
-    "Country":"co"
-  },
-  {
-    "City":"Cannes",
-    "People Count":5,
-    "Country Count":2,
-    "Men":5.0,
-    "Women":null,
-    "Country":"fr"
-  },
-  {
-    "City":"Cape Town",
-    "People Count":75,
-    "Country Count":8,
-    "Men":47.0,
-    "Women":28.0,
-    "Country":"za"
-  },
-  {
-    "City":"Carpi",
-    "People Count":22,
-    "Country Count":9,
-    "Men":16.0,
-    "Women":6.0,
-    "Country":"it"
-  },
-  {
-    "City":"Casablanca",
-    "People Count":35,
-    "Country Count":4,
-    "Men":27.0,
-    "Women":8.0,
-    "Country":"ma"
-  },
-  {
-    "City":"Casino - Stadion",
-    "People Count":2,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":1.0,
-    "Country":"us"
-  },
-  {
-    "City":"Castell\u00f3n",
-    "People Count":43,
-    "Country Count":6,
-    "Men":31.0,
-    "Women":12.0,
-    "Country":"es"
-  },
-  {
-    "City":"Cesano Boscone",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"it"
-  },
-  {
-    "City":"Chandler",
-    "People Count":25,
-    "Country Count":5,
-    "Men":13.0,
-    "Women":12.0,
-    "Country":"us"
-  },
-  {
-    "City":"Changsha",
-    "People Count":17,
-    "Country Count":3,
-    "Men":13.0,
-    "Women":4.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Chengdu",
-    "People Count":21,
-    "Country Count":4,
-    "Men":14.0,
-    "Women":7.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Chicago",
-    "People Count":396,
-    "Country Count":41,
-    "Men":244.0,
-    "Women":152.0,
-    "Country":"us"
-  },
-  {
-    "City":"Chongqing",
-    "People Count":77,
-    "Country Count":7,
-    "Men":46.0,
-    "Women":31.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Christchurch",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"nz"
-  },
-  {
-    "City":"Chuncheon",
-    "People Count":54,
-    "Country Count":5,
-    "Men":53.0,
-    "Women":1.0,
-    "Country":"kr"
-  },
-  {
-    "City":"City Hall",
-    "People Count":7,
-    "Country Count":2,
-    "Men":7.0,
-    "Women":null,
-    "Country":"md"
-  },
-  {
-    "City":"Ciudad de M\u00e9xico",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"mx"
-  },
-  {
-    "City":"Cleveland",
-    "People Count":7,
-    "Country Count":5,
-    "Men":7.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Columbia",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"us"
-  },
-  {
-    "City":"Columbus",
-    "People Count":4,
-    "Country Count":4,
-    "Men":2.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Commonwealth Stadium",
-    "People Count":9,
-    "Country Count":6,
-    "Men":null,
-    "Women":9.0,
-    "Country":"ca"
-  },
-  {
-    "City":"Copenhagen",
-    "People Count":35,
-    "Country Count":10,
-    "Men":19.0,
-    "Women":16.0,
-    "Country":"dk"
-  },
-  {
-    "City":"Corniche",
-    "People Count":9,
-    "Country Count":8,
-    "Men":9.0,
-    "Women":null,
-    "Country":"ae"
-  },
-  {
-    "City":"Cricket Ground",
-    "People Count":8,
-    "Country Count":4,
-    "Men":3.0,
-    "Women":5.0,
-    "Country":"np"
-  },
-  {
-    "City":"DS",
-    "People Count":13,
-    "Country Count":5,
-    "Men":7.0,
-    "Women":6.0,
-    "Country":"sd"
-  },
-  {
-    "City":"Daegu",
-    "People Count":154,
-    "Country Count":16,
-    "Men":106.0,
-    "Women":48.0,
-    "Country":"kr"
-  },
-  {
-    "City":"Dalian",
-    "People Count":42,
-    "Country Count":5,
-    "Men":22.0,
-    "Women":20.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Dallas",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"us"
-  },
-  {
-    "City":"Danzhou",
-    "People Count":3,
-    "Country Count":3,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Debno",
-    "People Count":14,
-    "Country Count":3,
-    "Men":9.0,
-    "Women":5.0,
-    "Country":"pl"
-  },
-  {
-    "City":"Den Haag",
-    "People Count":4,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":1.0,
-    "Country":"nl"
-  },
-  {
-    "City":"Dhaka",
-    "People Count":4,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":1.0,
-    "Country":"bd"
-  },
-  {
-    "City":"Dodger Stadium",
-    "People Count":8,
-    "Country Count":3,
-    "Men":2.0,
-    "Women":6.0,
-    "Country":"us"
-  },
-  {
-    "City":"Doha",
-    "People Count":48,
-    "Country Count":7,
-    "Men":25.0,
-    "Women":23.0,
-    "Country":"qa"
-  },
-  {
-    "City":"Dongguan",
-    "People Count":7,
-    "Country Count":4,
-    "Men":5.0,
-    "Women":2.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Dongying",
-    "People Count":53,
-    "Country Count":6,
-    "Men":32.0,
-    "Women":21.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Dresden",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"de"
-  },
-  {
-    "City":"Dubai",
-    "People Count":300,
-    "Country Count":14,
-    "Men":178.0,
-    "Women":122.0,
-    "Country":"ae"
-  },
-  {
-    "City":"Dublin",
-    "People Count":69,
-    "Country Count":11,
-    "Men":39.0,
-    "Women":30.0,
-    "Country":"ie"
-  },
-  {
-    "City":"Duluth",
-    "People Count":30,
-    "Country Count":8,
-    "Men":15.0,
-    "Women":15.0,
-    "Country":"us"
-  },
-  {
-    "City":"Durban",
-    "People Count":19,
-    "Country Count":5,
-    "Men":16.0,
-    "Women":3.0,
-    "Country":"za"
-  },
-  {
-    "City":"D\u00fcsseldorf",
-    "People Count":55,
-    "Country Count":13,
-    "Men":37.0,
-    "Women":18.0,
-    "Country":"de"
-  },
-  {
-    "City":"East Rutherford",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Edinburgh",
-    "People Count":6,
-    "Country Count":4,
-    "Men":4.0,
-    "Women":2.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Eindhoven",
-    "People Count":161,
-    "Country Count":9,
-    "Men":141.0,
-    "Women":20.0,
-    "Country":"nl"
-  },
-  {
-    "City":"Eldoret",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"ke"
-  },
-  {
-    "City":"Enschede",
-    "People Count":105,
-    "Country Count":20,
-    "Men":72.0,
-    "Women":33.0,
-    "Country":"nl"
-  },
-  {
-    "City":"Essen",
-    "People Count":6,
-    "Country Count":2,
-    "Men":5.0,
-    "Women":1.0,
-    "Country":"de"
-  },
-  {
-    "City":"Essonne",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"fr"
-  },
-  {
-    "City":"Estadio Atl\u00e9tico de la VIDENA",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":null
-  },
-  {
-    "City":"Est\u00e1dio Ol\u00edmpico",
-    "People Count":24,
-    "Country Count":15,
-    "Men":9.0,
-    "Women":15.0,
-    "Country":"es"
-  },
-  {
-    "City":"Eugene",
-    "People Count":9,
-    "Country Count":3,
-    "Men":8.0,
-    "Women":1.0,
-    "Country":"us"
-  },
-  {
-    "City":"Ferrara",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"it"
-  },
-  {
-    "City":"Firenze",
-    "People Count":43,
-    "Country Count":14,
-    "Men":25.0,
-    "Women":18.0,
-    "Country":"it"
-  },
-  {
-    "City":"Five Rings Sports Center",
-    "People Count":3,
-    "Country Count":3,
-    "Men":3.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Florence",
-    "People Count":5,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":2.0,
-    "Country":"it"
-  },
-  {
-    "City":"Frankfurt",
-    "People Count":317,
-    "Country Count":31,
-    "Men":175.0,
-    "Women":142.0,
-    "Country":"de"
-  },
-  {
-    "City":"Friedrichswall",
-    "People Count":14,
-    "Country Count":5,
-    "Men":9.0,
-    "Women":5.0,
-    "Country":"de"
-  },
-  {
-    "City":"Fukui",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Fukuoka",
-    "People Count":240,
-    "Country Count":35,
-    "Men":240.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Fuzhou",
-    "People Count":10,
-    "Country Count":3,
-    "Men":7.0,
-    "Women":3.0,
-    "Country":"cn"
-  },
-  {
-    "City":"F\u00fcrstenfeld",
-    "People Count":4,
-    "Country Count":4,
-    "Men":1.0,
-    "Women":3.0,
-    "Country":"at"
-  },
-  {
-    "City":"Gateshead",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"gb"
-  },
-  {
-    "City":"Gen\u00e8ve",
-    "People Count":21,
-    "Country Count":5,
-    "Men":16.0,
-    "Women":5.0,
-    "Country":"ch"
-  },
-  {
-    "City":"Gold Coast",
-    "People Count":87,
-    "Country Count":10,
-    "Men":55.0,
-    "Women":32.0,
-    "Country":"au"
-  },
-  {
-    "City":"Gongju",
-    "People Count":53,
-    "Country Count":6,
-    "Men":53.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Graz",
-    "People Count":4,
-    "Country Count":1,
-    "Men":4.0,
-    "Women":null,
-    "Country":"at"
-  },
-  {
-    "City":"Green Point Stadium",
-    "People Count":19,
-    "Country Count":6,
-    "Men":13.0,
-    "Women":6.0,
-    "Country":"za"
-  },
-  {
-    "City":"Gr\u00fcnau",
-    "People Count":3,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":1.0,
-    "Country":"de"
-  },
-  {
-    "City":"Guadalajara",
-    "People Count":5,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":1.0,
-    "Country":"mx"
-  },
-  {
-    "City":"Guangzhou",
-    "People Count":52,
-    "Country Count":7,
-    "Men":36.0,
-    "Women":16.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Guiyang",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Gunsan",
-    "People Count":20,
-    "Country Count":4,
-    "Men":20.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Gwangju",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Gyeongju",
-    "People Count":33,
-    "Country Count":4,
-    "Men":33.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Ha Long",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"ls"
-  },
-  {
-    "City":"Hamburg",
-    "People Count":289,
-    "Country Count":42,
-    "Men":185.0,
-    "Women":104.0,
-    "Country":"de"
-  },
-  {
-    "City":"Hampden Park",
-    "People Count":4,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":2.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Hangzhou",
-    "People Count":54,
-    "Country Count":6,
-    "Men":34.0,
-    "Women":20.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Hannover",
-    "People Count":69,
-    "Country Count":14,
-    "Men":50.0,
-    "Women":19.0,
-    "Country":"de"
-  },
-  {
-    "City":"Harbin",
-    "People Count":14,
-    "Country Count":3,
-    "Men":10.0,
-    "Women":4.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Hefei",
-    "People Count":22,
-    "Country Count":5,
-    "Men":15.0,
-    "Women":7.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Hengshui",
-    "People Count":66,
-    "Country Count":5,
-    "Men":43.0,
-    "Women":23.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Hiroshima",
-    "People Count":21,
-    "Country Count":11,
-    "Men":20.0,
-    "Women":1.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Hofu",
-    "People Count":57,
-    "Country Count":6,
-    "Men":51.0,
-    "Women":6.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Hong Kong",
-    "People Count":41,
-    "Country Count":5,
-    "Men":27.0,
-    "Women":14.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Honolulu",
-    "People Count":16,
-    "Country Count":5,
-    "Men":6.0,
-    "Women":10.0,
-    "Country":"us"
-  },
-  {
-    "City":"Houston",
-    "People Count":161,
-    "Country Count":24,
-    "Men":91.0,
-    "Women":70.0,
-    "Country":"us"
-  },
-  {
-    "City":"Huai'an",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Hula Lake Park",
-    "People Count":8,
-    "Country Count":2,
-    "Men":7.0,
-    "Women":1.0,
-    "Country":null
-  },
-  {
-    "City":"Huy",
-    "People Count":4,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":3.0,
-    "Country":"be"
-  },
-  {
-    "City":"H\u0151s\u00f6k tere",
-    "People Count":31,
-    "Country Count":13,
-    "Men":17.0,
-    "Women":14.0,
-    "Country":"hu"
-  },
-  {
-    "City":"Incheon",
-    "People Count":24,
-    "Country Count":5,
-    "Men":8.0,
-    "Women":16.0,
-    "Country":"kr"
-  },
-  {
-    "City":"Indianapolis",
-    "People Count":3,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Istanbul",
-    "People Count":84,
-    "Country Count":6,
-    "Men":38.0,
-    "Women":46.0,
-    "Country":"tr"
-  },
-  {
-    "City":"Izmir",
-    "People Count":14,
-    "Country Count":3,
-    "Men":9.0,
-    "Women":5.0,
-    "Country":"tr"
-  },
-  {
-    "City":"Jeonju",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Jersey City",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Jiaxing",
-    "People Count":6,
-    "Country Count":4,
-    "Men":3.0,
-    "Women":3.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Jilin",
-    "People Count":12,
-    "Country Count":3,
-    "Men":7.0,
-    "Women":5.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Jinan",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Jullundur",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"in"
-  },
-  {
-    "City":"Karl Marx Stadt",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"de"
-  },
-  {
-    "City":"Karlsruhe",
-    "People Count":3,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":null,
-    "Country":"de"
-  },
-  {
-    "City":"Kazan",
-    "People Count":7,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":3.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Kisumu",
-    "People Count":3,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":null,
-    "Country":"ke"
-  },
-  {
-    "City":"Kita-Kyushu",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Kobe",
-    "People Count":13,
-    "Country Count":5,
-    "Men":7.0,
-    "Women":6.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Kongju",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Ko\u0161ice",
-    "People Count":109,
-    "Country Count":8,
-    "Men":79.0,
-    "Women":30.0,
-    "Country":"sk"
-  },
-  {
-    "City":"Krak\u00f3w",
-    "People Count":7,
-    "Country Count":4,
-    "Men":5.0,
-    "Women":2.0,
-    "Country":"pl"
-  },
-  {
-    "City":"Kuala Lumpur",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"my"
-  },
-  {
-    "City":"Kuils River",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"za"
-  },
-  {
-    "City":"Kumamoto",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Kunming",
-    "People Count":5,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":2.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Kunsan",
-    "People Count":3,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":1.0,
-    "Country":"kr"
-  },
-  {
-    "City":"Kyongju",
-    "People Count":12,
-    "Country Count":6,
-    "Men":12.0,
-    "Women":null,
-    "Country":null
-  },
-  {
-    "City":"K\u00f6ln",
-    "People Count":72,
-    "Country Count":10,
-    "Men":54.0,
-    "Women":18.0,
-    "Country":"de"
-  },
-  {
-    "City":"K\u00f8benhavn",
-    "People Count":23,
-    "Country Count":6,
-    "Men":14.0,
-    "Women":9.0,
-    "Country":"dk"
-  },
-  {
-    "City":"La Baule",
-    "People Count":3,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":1.0,
-    "Country":"fr"
-  },
-  {
-    "City":"La Cartuja",
-    "People Count":11,
-    "Country Count":7,
-    "Men":null,
-    "Women":11.0,
-    "Country":"mx"
-  },
-  {
-    "City":"La Habana",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"cu"
-  },
-  {
-    "City":"La Rochelle",
-    "People Count":38,
-    "Country Count":3,
-    "Men":29.0,
-    "Women":9.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Lagos",
-    "People Count":8,
-    "Country Count":2,
-    "Men":8.0,
-    "Women":null,
-    "Country":"ng"
-  },
-  {
-    "City":"Lanzhou",
-    "People Count":25,
-    "Country Count":3,
-    "Men":11.0,
-    "Women":14.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Las Vegas",
-    "People Count":3,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Lausanne",
-    "People Count":3,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":1.0,
-    "Country":"ch"
-  },
-  {
-    "City":"Leipzig",
-    "People Count":3,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":1.0,
-    "Country":"de"
-  },
-  {
-    "City":"Lenin Stadium",
-    "People Count":3,
-    "Country Count":3,
-    "Men":3.0,
-    "Women":null,
-    "Country":"ru"
-  },
-  {
-    "City":"Letzigrund",
-    "People Count":8,
-    "Country Count":6,
-    "Men":2.0,
-    "Women":6.0,
-    "Country":"ch"
-  },
-  {
-    "City":"Le\u00f3n",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"fr"
-  },
-  {
-    "City":"Lille",
-    "People Count":9,
-    "Country Count":5,
-    "Men":8.0,
-    "Women":1.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Lima",
-    "People Count":24,
-    "Country Count":7,
-    "Men":13.0,
-    "Women":11.0,
-    "Country":"pe"
-  },
-  {
-    "City":"Linz",
-    "People Count":60,
-    "Country Count":8,
-    "Men":53.0,
-    "Women":7.0,
-    "Country":"at"
-  },
-  {
-    "City":"Lisboa",
-    "People Count":78,
-    "Country Count":8,
-    "Men":49.0,
-    "Women":29.0,
-    "Country":"pt"
-  },
-  {
-    "City":"Ljubljana",
-    "People Count":107,
-    "Country Count":8,
-    "Men":69.0,
-    "Women":38.0,
-    "Country":"si"
-  },
-  {
-    "City":"London",
-    "People Count":442,
-    "Country Count":53,
-    "Men":242.0,
-    "Women":200.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Los Angeles",
-    "People Count":64,
-    "Country Count":18,
-    "Men":38.0,
-    "Women":26.0,
-    "Country":"us"
-  },
-  {
-    "City":"Luzhniki Stadion",
-    "People Count":15,
-    "Country Count":8,
-    "Men":12.0,
-    "Women":3.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Lyon",
-    "People Count":12,
-    "Country Count":5,
-    "Men":12.0,
-    "Women":null,
-    "Country":"fr"
-  },
-  {
-    "City":"Maassluis",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"nl"
-  },
-  {
-    "City":"Macao",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Madrid",
-    "People Count":83,
-    "Country Count":6,
-    "Men":59.0,
-    "Women":24.0,
-    "Country":"es"
-  },
-  {
-    "City":"Mainz",
-    "People Count":5,
-    "Country Count":5,
-    "Men":4.0,
-    "Women":1.0,
-    "Country":"de"
-  },
-  {
-    "City":"Manchester",
-    "People Count":6,
-    "Country Count":3,
-    "Men":5.0,
-    "Women":1.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Marrakech",
-    "People Count":113,
-    "Country Count":8,
-    "Men":86.0,
-    "Women":27.0,
-    "Country":"ma"
-  },
-  {
-    "City":"Mazatl\u00e1n",
-    "People Count":2,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":1.0,
-    "Country":"mx"
-  },
-  {
-    "City":"Melbourne",
-    "People Count":19,
-    "Country Count":7,
-    "Men":9.0,
-    "Women":10.0,
-    "Country":"au"
-  },
-  {
-    "City":"Memorial Coliseum",
-    "People Count":17,
-    "Country Count":13,
-    "Men":8.0,
-    "Women":9.0,
-    "Country":"us"
-  },
-  {
-    "City":"Mersin",
-    "People Count":31,
-    "Country Count":7,
-    "Men":23.0,
-    "Women":8.0,
-    "Country":"tr"
-  },
-  {
-    "City":"Metairie",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Metz",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"fr"
-  },
-  {
-    "City":"Mexicali",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"mx"
-  },
-  {
-    "City":"Miami",
-    "People Count":2,
-    "Country Count":2,
-    "Men":null,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Milano",
-    "People Count":188,
-    "Country Count":19,
-    "Men":130.0,
-    "Women":58.0,
-    "Country":"it"
-  },
-  {
-    "City":"Minneapolis",
-    "People Count":2,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":1.0,
-    "Country":"us"
-  },
-  {
-    "City":"Minsk",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"by"
-  },
-  {
-    "City":"Mogilyov",
-    "People Count":2,
-    "Country Count":1,
-    "Men":null,
-    "Women":2.0,
-    "Country":"by"
-  },
-  {
-    "City":"Mombasa",
-    "People Count":7,
-    "Country Count":1,
-    "Men":7.0,
-    "Women":null,
-    "Country":"ke"
-  },
-  {
-    "City":"Monaco",
-    "People Count":5,
-    "Country Count":3,
-    "Men":4.0,
-    "Women":1.0,
-    "Country":"mc"
-  },
-  {
-    "City":"Monterrey",
-    "People Count":5,
-    "Country Count":2,
-    "Men":5.0,
-    "Women":null,
-    "Country":"mx"
-  },
-  {
-    "City":"Montr\u00e9al",
-    "People Count":5,
-    "Country Count":3,
-    "Men":4.0,
-    "Women":1.0,
-    "Country":"ca"
-  },
-  {
-    "City":"Monumento De Santiago",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"es"
-  },
-  {
-    "City":"Moskva",
-    "People Count":20,
-    "Country Count":5,
-    "Men":15.0,
-    "Women":5.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Mumbai",
-    "People Count":101,
-    "Country Count":6,
-    "Men":65.0,
-    "Women":36.0,
-    "Country":"in"
-  },
-  {
-    "City":"Municipal Mizuho Stadium",
-    "People Count":7,
-    "Country Count":5,
-    "Men":2.0,
-    "Women":5.0,
-    "Country":null
-  },
-  {
-    "City":"M\u00e1laga",
-    "People Count":61,
-    "Country Count":9,
-    "Men":39.0,
-    "Women":22.0,
-    "Country":"es"
-  },
-  {
-    "City":"M\u00fcnchen",
-    "People Count":17,
-    "Country Count":7,
-    "Men":9.0,
-    "Women":8.0,
-    "Country":"de"
-  },
-  {
-    "City":"M\u00fcnster",
-    "People Count":20,
-    "Country Count":2,
-    "Men":15.0,
-    "Women":5.0,
-    "Country":"de"
-  },
-  {
-    "City":"Nagano",
-    "People Count":36,
-    "Country Count":7,
-    "Men":22.0,
-    "Women":14.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Nagoya",
-    "People Count":182,
-    "Country Count":23,
-    "Men":null,
-    "Women":182.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Nairobi",
-    "People Count":51,
-    "Country Count":1,
-    "Men":40.0,
-    "Women":11.0,
-    "Country":"ke"
-  },
-  {
-    "City":"Nanchang",
-    "People Count":20,
-    "Country Count":4,
-    "Men":15.0,
-    "Women":5.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Nanjing",
-    "People Count":28,
-    "Country Count":3,
-    "Men":11.0,
-    "Women":17.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Nanning",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Napoli",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"it"
-  },
-  {
-    "City":"Nashville",
-    "People Count":2,
-    "Country Count":2,
-    "Men":null,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"National Stadium",
-    "People Count":53,
-    "Country Count":25,
-    "Men":25.0,
-    "Women":28.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Neckarstadion",
-    "People Count":6,
-    "Country Count":4,
-    "Men":5.0,
-    "Women":1.0,
-    "Country":"de"
-  },
-  {
-    "City":"New Taipei City",
-    "People Count":5,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":3.0,
-    "Country":"tw"
-  },
-  {
-    "City":"New York",
-    "People Count":170,
-    "Country Count":33,
-    "Men":86.0,
-    "Women":84.0,
-    "Country":"us"
-  },
-  {
-    "City":"Niagara Falls",
-    "People Count":4,
-    "Country Count":1,
-    "Men":4.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Nice",
-    "People Count":6,
-    "Country Count":2,
-    "Men":5.0,
-    "Women":1.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Nobeoka",
-    "People Count":15,
-    "Country Count":1,
-    "Men":15.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Nov\u00e9 Mesto nad V\u00e1hom",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"sk"
-  },
-  {
-    "City":"Nur-Sultan",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"kz"
-  },
-  {
-    "City":"N\u00e9pstadion",
-    "People Count":6,
-    "Country Count":5,
-    "Men":null,
-    "Women":6.0,
-    "Country":"hu"
-  },
-  {
-    "City":"Odense",
-    "People Count":3,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":null,
-    "Country":"dk"
-  },
-  {
-    "City":"Odeonplatz",
-    "People Count":17,
-    "Country Count":10,
-    "Men":9.0,
-    "Women":8.0,
-    "Country":null
-  },
-  {
-    "City":"Odori Park",
-    "People Count":16,
-    "Country Count":12,
-    "Men":9.0,
-    "Women":7.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Oita",
-    "People Count":125,
-    "Country Count":16,
-    "Men":125.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Olympiastadion",
-    "People Count":64,
-    "Country Count":26,
-    "Men":28.0,
-    "Women":36.0,
-    "Country":"de"
-  },
-  {
-    "City":"Olympic Stadium",
-    "People Count":94,
-    "Country Count":31,
-    "Men":26.0,
-    "Women":68.0,
-    "Country":"nl"
-  },
-  {
-    "City":"Omsk",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Orlando",
-    "People Count":22,
-    "Country Count":2,
-    "Men":10.0,
-    "Women":12.0,
-    "Country":"us"
-  },
-  {
-    "City":"Osaka",
-    "People Count":340,
-    "Country Count":32,
-    "Men":162.0,
-    "Women":178.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Otsu",
-    "People Count":210,
-    "Country Count":22,
-    "Men":210.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Ottawa",
-    "People Count":108,
-    "Country Count":10,
-    "Men":67.0,
-    "Women":41.0,
-    "Country":"ca"
-  },
-  {
-    "City":"Padova",
-    "People Count":22,
-    "Country Count":6,
-    "Men":19.0,
-    "Women":3.0,
-    "Country":"it"
-  },
-  {
-    "City":"Palermo",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"it"
-  },
-  {
-    "City":"Pardubice",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"cz"
-  },
-  {
-    "City":"Paris",
-    "People Count":414,
-    "Country Count":34,
-    "Men":278.0,
-    "Women":136.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Perm",
-    "People Count":2,
-    "Country Count":1,
-    "Men":null,
-    "Women":2.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Perth",
-    "People Count":2,
-    "Country Count":2,
-    "Men":null,
-    "Women":2.0,
-    "Country":"au"
-  },
-  {
-    "City":"Philadelphia",
-    "People Count":3,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Pittsburgh",
-    "People Count":3,
-    "Country Count":3,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Podgorica",
-    "People Count":2,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":null,
-    "Country":"me"
-  },
-  {
-    "City":"Port Elizabeth",
-    "People Count":10,
-    "Country Count":2,
-    "Men":9.0,
-    "Women":1.0,
-    "Country":"za"
-  },
-  {
-    "City":"Porto",
-    "People Count":36,
-    "Country Count":4,
-    "Men":25.0,
-    "Women":11.0,
-    "Country":"pt"
-  },
-  {
-    "City":"Porto Alegre",
-    "People Count":13,
-    "Country Count":4,
-    "Men":12.0,
-    "Women":1.0,
-    "Country":"br"
-  },
-  {
-    "City":"Poznan",
-    "People Count":14,
-    "Country Count":4,
-    "Men":11.0,
-    "Women":3.0,
-    "Country":"pl"
-  },
-  {
-    "City":"Praha",
-    "People Count":195,
-    "Country Count":21,
-    "Men":118.0,
-    "Women":77.0,
-    "Country":"cz"
-  },
-  {
-    "City":"Prinzipalmarkt",
-    "People Count":10,
-    "Country Count":3,
-    "Men":8.0,
-    "Women":2.0,
-    "Country":"de"
-  },
-  {
-    "City":"Providence",
-    "People Count":4,
-    "Country Count":2,
-    "Men":null,
-    "Women":4.0,
-    "Country":"us"
-  },
-  {
-    "City":"Pukou",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Pulford",
-    "People Count":5,
-    "Country Count":4,
-    "Men":2.0,
-    "Women":3.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Pyongyang",
-    "People Count":29,
-    "Country Count":3,
-    "Men":6.0,
-    "Women":23.0,
-    "Country":"kp"
-  },
-  {
-    "City":"Qiantang River Green Belt",
-    "People Count":3,
-    "Country Count":3,
-    "Men":null,
-    "Women":3.0,
-    "Country":null
-  },
-  {
-    "City":"Qingdao",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Rabat",
-    "People Count":69,
-    "Country Count":7,
-    "Men":45.0,
-    "Women":24.0,
-    "Country":"ma"
-  },
-  {
-    "City":"Rantaraitti",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"fi"
-  },
-  {
-    "City":"Ravenna",
-    "People Count":11,
-    "Country Count":4,
-    "Men":8.0,
-    "Women":3.0,
-    "Country":"it"
-  },
-  {
-    "City":"Rawhide Events Center",
-    "People Count":12,
-    "Country Count":5,
-    "Men":10.0,
-    "Women":2.0,
-    "Country":null
-  },
-  {
-    "City":"Reggio Emilia",
-    "People Count":2,
-    "Country Count":2,
-    "Men":null,
-    "Women":2.0,
-    "Country":"it"
-  },
-  {
-    "City":"Reims",
-    "People Count":57,
-    "Country Count":11,
-    "Men":49.0,
-    "Women":8.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Riga",
-    "People Count":13,
-    "Country Count":2,
-    "Men":6.0,
-    "Women":7.0,
-    "Country":"lv"
-  },
-  {
-    "City":"Rio de Janeiro",
-    "People Count":14,
-    "Country Count":5,
-    "Men":6.0,
-    "Women":8.0,
-    "Country":"br"
-  },
-  {
-    "City":"Riyadh",
-    "People Count":52,
-    "Country Count":5,
-    "Men":28.0,
-    "Women":24.0,
-    "Country":"sa"
-  },
-  {
-    "City":"Rockland Lake State Park",
-    "People Count":6,
-    "Country Count":5,
-    "Men":5.0,
-    "Women":1.0,
-    "Country":"us"
-  },
-  {
-    "City":"Roma",
-    "People Count":198,
-    "Country Count":21,
-    "Men":140.0,
-    "Women":58.0,
-    "Country":"it"
-  },
-  {
-    "City":"Rotterdam",
-    "People Count":373,
-    "Country Count":41,
-    "Men":274.0,
-    "Women":99.0,
-    "Country":"nl"
-  },
-  {
-    "City":"Sacramento",
-    "People Count":9,
-    "Country Count":7,
-    "Men":7.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Saitama",
-    "People Count":15,
-    "Country Count":5,
-    "Men":null,
-    "Women":15.0,
-    "Country":"jp"
-  },
-  {
-    "City":"San Antonio",
-    "People Count":2,
-    "Country Count":2,
-    "Men":null,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"San Diego",
-    "People Count":25,
-    "Country Count":7,
-    "Men":15.0,
-    "Women":10.0,
-    "Country":"us"
-  },
-  {
-    "City":"San Felice Circeo",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"it"
-  },
-  {
-    "City":"San Francisco",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"San Sebasti\u00e1n",
-    "People Count":38,
-    "Country Count":8,
-    "Men":28.0,
-    "Women":10.0,
-    "Country":"es"
-  },
-  {
-    "City":"Santiago de Chile",
-    "People Count":14,
-    "Country Count":7,
-    "Men":10.0,
-    "Women":4.0,
-    "Country":"cl"
-  },
-  {
-    "City":"Sapporo",
-    "People Count":34,
-    "Country Count":3,
-    "Men":17.0,
-    "Women":17.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Saransk",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"ru"
-  },
-  {
-    "City":"See Genezareth",
-    "People Count":36,
-    "Country Count":5,
-    "Men":35.0,
-    "Women":1.0,
-    "Country":"il"
-  },
-  {
-    "City":"Senshu",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Seoul",
-    "People Count":320,
-    "Country Count":29,
-    "Men":250.0,
-    "Women":70.0,
-    "Country":"kr"
-  },
-  {
-    "City":"Sevilla",
-    "People Count":323,
-    "Country Count":52,
-    "Men":220.0,
-    "Women":103.0,
-    "Country":"es"
-  },
-  {
-    "City":"Shanghai",
-    "People Count":117,
-    "Country Count":13,
-    "Men":68.0,
-    "Women":49.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Shaoxing",
-    "People Count":2,
-    "Country Count":2,
-    "Men":null,
-    "Women":2.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Shenzhen",
-    "People Count":22,
-    "Country Count":5,
-    "Men":17.0,
-    "Women":5.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Shijiazhuang",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Shizuoka",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"jp"
-  },
-  {
-    "City":"Siena",
-    "People Count":47,
-    "Country Count":13,
-    "Men":31.0,
-    "Women":16.0,
-    "Country":"it"
-  },
-  {
-    "City":"Singapore",
-    "People Count":4,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":1.0,
-    "Country":"sg"
-  },
-  {
-    "City":"Sochi",
-    "People Count":4,
-    "Country Count":1,
-    "Men":null,
-    "Women":4.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Sofia",
-    "People Count":3,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"bg"
-  },
-  {
-    "City":"St. Louis",
-    "People Count":3,
-    "Country Count":1,
-    "Men":null,
-    "Women":3.0,
-    "Country":"us"
-  },
-  {
-    "City":"St. Paul",
-    "People Count":31,
-    "Country Count":11,
-    "Men":18.0,
-    "Women":13.0,
-    "Country":"us"
-  },
-  {
-    "City":"St. Petersburg",
-    "People Count":14,
-    "Country Count":5,
-    "Men":7.0,
-    "Women":7.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Stade de France",
-    "People Count":94,
-    "Country Count":39,
-    "Men":55.0,
-    "Women":39.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Stadio Olimpico",
-    "People Count":2,
-    "Country Count":2,
-    "Men":1.0,
-    "Women":1.0,
-    "Country":"it"
-  },
-  {
-    "City":"Stadion Ev\u017eena Ro\u0161ick\u00e9ho",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"cz"
-  },
-  {
-    "City":"Stellenbosch",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"za"
-  },
-  {
-    "City":"Stockholm",
-    "People Count":20,
-    "Country Count":7,
-    "Men":16.0,
-    "Women":4.0,
-    "Country":"se"
-  },
-  {
-    "City":"Suzhou",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Swakopmund",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"na"
-  },
-  {
-    "City":"Sydney",
-    "People Count":34,
-    "Country Count":8,
-    "Men":16.0,
-    "Women":18.0,
-    "Country":"au"
-  },
-  {
-    "City":"S\u00e3o Paulo",
-    "People Count":3,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":null,
-    "Country":"br"
-  },
-  {
-    "City":"Taipei City",
-    "People Count":29,
-    "Country Count":7,
-    "Men":20.0,
-    "Women":9.0,
-    "Country":"au"
-  },
-  {
-    "City":"Taiyuan",
-    "People Count":51,
-    "Country Count":7,
-    "Men":34.0,
-    "Women":17.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Tallinn",
-    "People Count":4,
-    "Country Count":2,
-    "Men":3.0,
-    "Women":1.0,
-    "Country":"ee"
-  },
-  {
-    "City":"Tel Aviv",
-    "People Count":4,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":null,
-    "Country":"il"
-  },
-  {
-    "City":"Tempe",
-    "People Count":4,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":null,
-    "Country":"us"
-  },
-  {
-    "City":"Tianjin",
-    "People Count":12,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":10.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Tokyo",
-    "People Count":485,
-    "Country Count":42,
-    "Men":335.0,
-    "Women":150.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Torino",
-    "People Count":97,
-    "Country Count":16,
-    "Men":69.0,
-    "Women":28.0,
-    "Country":"it"
-  },
-  {
-    "City":"Toronto",
-    "People Count":151,
-    "Country Count":14,
-    "Men":85.0,
-    "Women":66.0,
-    "Country":"ca"
-  },
-  {
-    "City":"Torre\u00f3n",
-    "People Count":10,
-    "Country Count":2,
-    "Men":9.0,
-    "Women":1.0,
-    "Country":"mx"
-  },
-  {
-    "City":"Toulouse",
-    "People Count":8,
-    "Country Count":3,
-    "Men":7.0,
-    "Women":1.0,
-    "Country":"fr"
-  },
-  {
-    "City":"Treviso",
-    "People Count":5,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":1.0,
-    "Country":"it"
-  },
-  {
-    "City":"Trieste",
-    "People Count":12,
-    "Country Count":2,
-    "Men":11.0,
-    "Women":1.0,
-    "Country":"it"
-  },
-  {
-    "City":"Tunis",
-    "People Count":2,
-    "Country Count":1,
-    "Men":2.0,
-    "Women":null,
-    "Country":"tn"
-  },
-  {
-    "City":"Two Harbors to Duluth",
-    "People Count":6,
-    "Country Count":3,
-    "Men":3.0,
-    "Women":3.0,
-    "Country":null
-  },
-  {
-    "City":"Tyswik",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":null
-  },
-  {
-    "City":"Ullevi Stadium",
-    "People Count":3,
-    "Country Count":3,
-    "Men":3.0,
-    "Women":null,
-    "Country":"se"
-  },
-  {
-    "City":"Utrecht",
-    "People Count":7,
-    "Country Count":3,
-    "Men":7.0,
-    "Women":null,
-    "Country":"nl"
-  },
-  {
-    "City":"Uzhgorod",
-    "People Count":5,
-    "Country Count":1,
-    "Men":3.0,
-    "Women":2.0,
-    "Country":"ua"
-  },
-  {
-    "City":"Valencia",
-    "People Count":402,
-    "Country Count":60,
-    "Men":253.0,
-    "Women":149.0,
-    "Country":"es"
-  },
-  {
-    "City":"Valley Cottage",
-    "People Count":3,
-    "Country Count":3,
-    "Men":1.0,
-    "Women":2.0,
-    "Country":"us"
-  },
-  {
-    "City":"Vantaa",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"fi"
-  },
-  {
-    "City":"Venezia",
-    "People Count":88,
-    "Country Count":13,
-    "Men":63.0,
-    "Women":25.0,
-    "Country":"it"
-  },
-  {
-    "City":"Verona",
-    "People Count":6,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":2.0,
-    "Country":"it"
-  },
-  {
-    "City":"Victoria",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"au"
-  },
-  {
-    "City":"Victoria Square",
-    "People Count":4,
-    "Country Count":4,
-    "Men":1.0,
-    "Women":3.0,
-    "Country":"ca"
-  },
-  {
-    "City":"Vilnius",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"lt"
-  },
-  {
-    "City":"Volgograd",
-    "People Count":4,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":3.0,
-    "Country":"ru"
-  },
-  {
-    "City":"Warszawa",
-    "People Count":68,
-    "Country Count":8,
-    "Men":49.0,
-    "Women":19.0,
-    "Country":"pl"
-  },
-  {
-    "City":"Wexford",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"ie"
-  },
-  {
-    "City":"Wien",
-    "People Count":186,
-    "Country Count":27,
-    "Men":130.0,
-    "Women":56.0,
-    "Country":"at"
-  },
-  {
-    "City":"Wiri",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"nz"
-  },
-  {
-    "City":"Wroc\u0142aw",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"pl"
-  },
-  {
-    "City":"Wuhan",
-    "People Count":48,
-    "Country Count":5,
-    "Men":27.0,
-    "Women":21.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Wuxi",
-    "People Count":85,
-    "Country Count":6,
-    "Men":53.0,
-    "Women":32.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Xi'an",
-    "People Count":4,
-    "Country Count":2,
-    "Men":2.0,
-    "Women":2.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Xiamen",
-    "People Count":133,
-    "Country Count":10,
-    "Men":82.0,
-    "Women":51.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Xichang",
-    "People Count":4,
-    "Country Count":2,
-    "Men":4.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Xuzhou",
-    "People Count":13,
-    "Country Count":2,
-    "Men":9.0,
-    "Women":4.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Yecheon",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"kr"
-  },
-  {
-    "City":"Yichang",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Yingkou",
-    "People Count":5,
-    "Country Count":2,
-    "Men":5.0,
-    "Women":null,
-    "Country":"cn"
-  },
-  {
-    "City":"Yokohama",
-    "People Count":28,
-    "Country Count":12,
-    "Men":null,
-    "Women":28.0,
-    "Country":"jp"
-  },
-  {
-    "City":"Zagreb",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"hr"
-  },
-  {
-    "City":"Zaragoza",
-    "People Count":1,
-    "Country Count":1,
-    "Men":1.0,
-    "Women":null,
-    "Country":"es"
-  },
-  {
-    "City":"Zheng-Kai",
-    "People Count":1,
-    "Country Count":1,
-    "Men":null,
-    "Women":1.0,
-    "Country":"gb"
-  },
-  {
-    "City":"Zhengzhou",
-    "People Count":19,
-    "Country Count":4,
-    "Men":13.0,
-    "Women":6.0,
-    "Country":"cn"
-  },
-  {
-    "City":"Z\u00fcrich",
-    "People Count":45,
-    "Country Count":9,
-    "Men":40.0,
-    "Women":5.0,
-    "Country":"ch"
-  },
-  {
-    "City":"\u0141\u00f3d\u017a",
-    "People Count":14,
-    "Country Count":3,
-    "Men":12.0,
-    "Women":2.0,
-    "Country":"pl"
+    "City": "Abu Dhabi",
+    "People Count": 70,
+    "Country Count": 10,
+    "Men": 39,
+    "Women": 31,
+    "Country": "ae",
+    "Other Names": []
+  },
+  {
+    "City": "Adelaide",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "au",
+    "Other Names": []
+  },
+  {
+    "City": "Algiers",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 0,
+    "Country": "dz",
+    "Other Names": []
+  },
+  {
+    "City": "Amsterdam",
+    "People Count": 361,
+    "Country Count": 37,
+    "Men": 247,
+    "Women": 114,
+    "Country": "nl",
+    "Other Names": []
+  },
+  {
+    "City": "Annecy",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 3,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Antwerpen",
+    "People Count": 5,
+    "Country Count": 3,
+    "Men": 5,
+    "Women": 0,
+    "Country": "be",
+    "Other Names": [
+      "Berchem"
+    ]
+  },
+  {
+    "City": "Athina",
+    "People Count": 16,
+    "Country Count": 7,
+    "Men": 10,
+    "Women": 6,
+    "Country": "gr",
+    "Other Names": [
+      "Olympic Stadium"
+    ]
+  },
+  {
+    "City": "Atlanta",
+    "People Count": 19,
+    "Country Count": 5,
+    "Men": 7,
+    "Women": 12,
+    "Country": "us",
+    "Other Names": [
+      "Olympic Stadium"
+    ]
+  },
+  {
+    "City": "Auckland",
+    "People Count": 6,
+    "Country Count": 5,
+    "Men": 5,
+    "Women": 1,
+    "Country": "nz",
+    "Other Names": [
+      "Wiri"
+    ]
+  },
+  {
+    "City": "Austin",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Aveiro",
+    "People Count": 6,
+    "Country Count": 4,
+    "Men": 5,
+    "Women": 1,
+    "Country": "pt",
+    "Other Names": []
+  },
+  {
+    "City": "Baltimore",
+    "People Count": 3,
+    "Country Count": 3,
+    "Men": 1,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Bangkok",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "th",
+    "Other Names": []
+  },
+  {
+    "City": "Barcelona",
+    "People Count": 170,
+    "Country Count": 18,
+    "Men": 118,
+    "Women": 52,
+    "Country": "es",
+    "Other Names": []
+  },
+  {
+    "City": "Beijing",
+    "People Count": 214,
+    "Country Count": 22,
+    "Men": 120,
+    "Women": 94,
+    "Country": "cn",
+    "Other Names": [
+      "National Stadium"
+    ]
+  },
+  {
+    "City": "Beirut",
+    "People Count": 13,
+    "Country Count": 6,
+    "Men": 7,
+    "Women": 6,
+    "Country": "lb",
+    "Other Names": []
+  },
+  {
+    "City": "Belaya Tserkva",
+    "People Count": 6,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 3,
+    "Country": "ua",
+    "Other Names": [
+      "Belaya Tserkov"
+    ]
+  },
+  {
+    "City": "Belp",
+    "People Count": 3,
+    "Country Count": 3,
+    "Men": 0,
+    "Women": 3,
+    "Country": "ch",
+    "Other Names": []
+  },
+  {
+    "City": "Bengaluru",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "in",
+    "Other Names": []
+  },
+  {
+    "City": "Beograd",
+    "People Count": 15,
+    "Country Count": 4,
+    "Men": 13,
+    "Women": 2,
+    "Country": "rs",
+    "Other Names": [
+      "Belgrade"
+    ]
+  },
+  {
+    "City": "Beppu",
+    "People Count": 59,
+    "Country Count": 11,
+    "Men": 59,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Berlin",
+    "People Count": 532,
+    "Country Count": 43,
+    "Men": 300,
+    "Women": 232,
+    "Country": "de",
+    "Other Names": [
+      "Grünau",
+      "Olympiastadion"
+    ]
+  },
+  {
+    "City": "Birmingham",
+    "People Count": 33,
+    "Country Count": 16,
+    "Men": 19,
+    "Women": 14,
+    "Country": "gb",
+    "Other Names": [
+      "Alexander Stadium",
+      "Victoria Square"
+    ]
+  },
+  {
+    "City": "Birmingham, Alabama",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": [
+      "Birmingham"
+    ]
+  },
+  {
+    "City": "Bloemfontein",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "za",
+    "Other Names": []
+  },
+  {
+    "City": "Bordeaux",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Boston",
+    "People Count": 14,
+    "Country Count": 9,
+    "Men": 11,
+    "Women": 3,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Bregenz",
+    "People Count": 8,
+    "Country Count": 2,
+    "Men": 7,
+    "Women": 1,
+    "Country": "at",
+    "Other Names": [
+      "Casino - Stadion"
+    ]
+  },
+  {
+    "City": "Brescia",
+    "People Count": 13,
+    "Country Count": 2,
+    "Men": 13,
+    "Women": 0,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Brighton",
+    "People Count": 10,
+    "Country Count": 2,
+    "Men": 8,
+    "Women": 2,
+    "Country": "gb",
+    "Other Names": []
+  },
+  {
+    "City": "Brisbane",
+    "People Count": 6,
+    "Country Count": 5,
+    "Men": 6,
+    "Women": 0,
+    "Country": "au",
+    "Other Names": []
+  },
+  {
+    "City": "Brussels-Leuven",
+    "People Count": 16,
+    "Country Count": 7,
+    "Men": 9,
+    "Women": 7,
+    "Country": "be",
+    "Other Names": []
+  },
+  {
+    "City": "Bruxelles",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 0,
+    "Country": "be",
+    "Other Names": [
+      "Bruxelles - Brussel"
+    ]
+  },
+  {
+    "City": "Bucureşti",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "ro",
+    "Other Names": [
+      "Bucharest"
+    ]
+  },
+  {
+    "City": "Budapest",
+    "People Count": 39,
+    "Country Count": 19,
+    "Men": 18,
+    "Women": 21,
+    "Country": "hu",
+    "Other Names": [
+      "Hősök tere",
+      "Népstadion"
+    ]
+  },
+  {
+    "City": "Buenos Aires",
+    "People Count": 44,
+    "Country Count": 7,
+    "Men": 29,
+    "Women": 15,
+    "Country": "ar",
+    "Other Names": []
+  },
+  {
+    "City": "Buffalo",
+    "People Count": 4,
+    "Country Count": 1,
+    "Men": 4,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Buri Ram",
+    "People Count": 13,
+    "Country Count": 2,
+    "Men": 8,
+    "Women": 5,
+    "Country": "th",
+    "Other Names": [
+      "Buri Ram Province"
+    ]
+  },
+  {
+    "City": "Cali",
+    "People Count": 7,
+    "Country Count": 3,
+    "Men": 5,
+    "Women": 2,
+    "Country": "co",
+    "Other Names": []
+  },
+  {
+    "City": "Cannes",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 5,
+    "Women": 0,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Cape Town",
+    "People Count": 93,
+    "Country Count": 9,
+    "Men": 59,
+    "Women": 34,
+    "Country": "za",
+    "Other Names": [
+      "Green Point Stadium",
+      "Kuils River"
+    ]
+  },
+  {
+    "City": "Carpi",
+    "People Count": 22,
+    "Country Count": 9,
+    "Men": 16,
+    "Women": 6,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Casablanca",
+    "People Count": 35,
+    "Country Count": 4,
+    "Men": 27,
+    "Women": 8,
+    "Country": "ma",
+    "Other Names": []
+  },
+  {
+    "City": "Castellón",
+    "People Count": 43,
+    "Country Count": 6,
+    "Men": 31,
+    "Women": 12,
+    "Country": "es",
+    "Other Names": [
+      "Castelló / Castellón"
+    ]
+  },
+  {
+    "City": "Cesano Boscone",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Chandler",
+    "People Count": 37,
+    "Country Count": 8,
+    "Men": 23,
+    "Women": 14,
+    "Country": "us",
+    "Other Names": [
+      "Rawhide Events Center"
+    ]
+  },
+  {
+    "City": "Changsha",
+    "People Count": 17,
+    "Country Count": 3,
+    "Men": 13,
+    "Women": 4,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Chemnitz",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "de",
+    "Other Names": [
+      "Karl Marx Stadt"
+    ]
+  },
+  {
+    "City": "Chengdu",
+    "People Count": 21,
+    "Country Count": 4,
+    "Men": 14,
+    "Women": 7,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Chicago",
+    "People Count": 396,
+    "Country Count": 41,
+    "Men": 244,
+    "Women": 152,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Chongqing",
+    "People Count": 77,
+    "Country Count": 7,
+    "Men": 46,
+    "Women": 31,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Christchurch",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "nz",
+    "Other Names": []
+  },
+  {
+    "City": "Chuncheon",
+    "People Count": 54,
+    "Country Count": 5,
+    "Men": 53,
+    "Women": 1,
+    "Country": "kr",
+    "Other Names": [
+      "Chuncheon-si"
+    ]
+  },
+  {
+    "City": "Ciudad de México",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "mx",
+    "Other Names": [
+      "Mexico City"
+    ]
+  },
+  {
+    "City": "Cleveland",
+    "People Count": 7,
+    "Country Count": 5,
+    "Men": 7,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Columbia",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Columbus",
+    "People Count": 4,
+    "Country Count": 4,
+    "Men": 2,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Copenhagen",
+    "People Count": 57,
+    "Country Count": 13,
+    "Men": 32,
+    "Women": 25,
+    "Country": "dk",
+    "Other Names": [
+      "København"
+    ]
+  },
+  {
+    "City": "Daegu",
+    "People Count": 166,
+    "Country Count": 19,
+    "Men": 112,
+    "Women": 54,
+    "Country": "kr",
+    "Other Names": [
+      "DS"
+    ]
+  },
+  {
+    "City": "Dalian",
+    "People Count": 42,
+    "Country Count": 5,
+    "Men": 22,
+    "Women": 20,
+    "Country": "cn",
+    "Other Names": [
+      "Dalian City"
+    ]
+  },
+  {
+    "City": "Dallas",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Danzhou",
+    "People Count": 3,
+    "Country Count": 3,
+    "Men": 1,
+    "Women": 2,
+    "Country": "cn",
+    "Other Names": [
+      "Danzhou City"
+    ]
+  },
+  {
+    "City": "Debno",
+    "People Count": 14,
+    "Country Count": 3,
+    "Men": 9,
+    "Women": 5,
+    "Country": "pl",
+    "Other Names": [
+      "Dębno"
+    ]
+  },
+  {
+    "City": "Den Haag",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 1,
+    "Country": "nl",
+    "Other Names": [
+      "The Hague"
+    ]
+  },
+  {
+    "City": "Dhaka",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 1,
+    "Country": "bd",
+    "Other Names": []
+  },
+  {
+    "City": "Doha",
+    "People Count": 57,
+    "Country Count": 10,
+    "Men": 34,
+    "Women": 23,
+    "Country": "qa",
+    "Other Names": [
+      "Corniche"
+    ]
+  },
+  {
+    "City": "Dongguan",
+    "People Count": 7,
+    "Country Count": 4,
+    "Men": 5,
+    "Women": 2,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Dongying",
+    "People Count": 53,
+    "Country Count": 6,
+    "Men": 32,
+    "Women": 21,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Dresden",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "Dubai",
+    "People Count": 300,
+    "Country Count": 14,
+    "Men": 178,
+    "Women": 122,
+    "Country": "ae",
+    "Other Names": []
+  },
+  {
+    "City": "Dublin",
+    "People Count": 69,
+    "Country Count": 11,
+    "Men": 39,
+    "Women": 30,
+    "Country": "ie",
+    "Other Names": []
+  },
+  {
+    "City": "Duluth",
+    "People Count": 35,
+    "Country Count": 8,
+    "Men": 17,
+    "Women": 18,
+    "Country": "us",
+    "Other Names": [
+      "Two Harbors to Duluth"
+    ]
+  },
+  {
+    "City": "Durban",
+    "People Count": 19,
+    "Country Count": 5,
+    "Men": 16,
+    "Women": 3,
+    "Country": "za",
+    "Other Names": []
+  },
+  {
+    "City": "Düsseldorf",
+    "People Count": 55,
+    "Country Count": 13,
+    "Men": 37,
+    "Women": 18,
+    "Country": "de",
+    "Other Names": [
+      "Dusseldorf"
+    ]
+  },
+  {
+    "City": "East Rutherford",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Edinburgh",
+    "People Count": 6,
+    "Country Count": 4,
+    "Men": 4,
+    "Women": 2,
+    "Country": "gb",
+    "Other Names": [
+      "City of Edinburgh"
+    ]
+  },
+  {
+    "City": "Edmonton",
+    "People Count": 9,
+    "Country Count": 6,
+    "Men": 0,
+    "Women": 9,
+    "Country": "ca",
+    "Other Names": [
+      "Commonwealth Stadium"
+    ]
+  },
+  {
+    "City": "Eindhoven",
+    "People Count": 161,
+    "Country Count": 9,
+    "Men": 141,
+    "Women": 20,
+    "Country": "nl",
+    "Other Names": []
+  },
+  {
+    "City": "Eldoret",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "ke",
+    "Other Names": []
+  },
+  {
+    "City": "Enschede",
+    "People Count": 105,
+    "Country Count": 20,
+    "Men": 72,
+    "Women": 33,
+    "Country": "nl",
+    "Other Names": []
+  },
+  {
+    "City": "Essen",
+    "People Count": 6,
+    "Country Count": 2,
+    "Men": 5,
+    "Women": 1,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "Essonne",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Eugene",
+    "People Count": 54,
+    "Country Count": 21,
+    "Men": 40,
+    "Women": 14,
+    "Country": "us",
+    "Other Names": [
+      "Autzen Complex"
+    ]
+  },
+  {
+    "City": "Ferrara",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Firenze",
+    "People Count": 48,
+    "Country Count": 14,
+    "Men": 28,
+    "Women": 20,
+    "Country": "it",
+    "Other Names": [
+      "Florence"
+    ]
+  },
+  {
+    "City": "Frankfurt",
+    "People Count": 317,
+    "Country Count": 31,
+    "Men": 175,
+    "Women": 142,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "Fukui",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": [
+      "Fukui Prefecture"
+    ]
+  },
+  {
+    "City": "Fukuoka",
+    "People Count": 240,
+    "Country Count": 35,
+    "Men": 240,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": [
+      "Fukuoka Prefecture"
+    ]
+  },
+  {
+    "City": "Fuzhou",
+    "People Count": 10,
+    "Country Count": 3,
+    "Men": 7,
+    "Women": 3,
+    "Country": "cn",
+    "Other Names": [
+      "Fuzhou City"
+    ]
+  },
+  {
+    "City": "Fürstenfeld",
+    "People Count": 4,
+    "Country Count": 4,
+    "Men": 1,
+    "Women": 3,
+    "Country": "at",
+    "Other Names": []
+  },
+  {
+    "City": "Gateshead",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "gb",
+    "Other Names": []
+  },
+  {
+    "City": "Genève",
+    "People Count": 21,
+    "Country Count": 5,
+    "Men": 16,
+    "Women": 5,
+    "Country": "ch",
+    "Other Names": [
+      "Geneva"
+    ]
+  },
+  {
+    "City": "Glasgow",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 2,
+    "Country": "gb",
+    "Other Names": [
+      "Hampden Park"
+    ]
+  },
+  {
+    "City": "Gold Coast",
+    "People Count": 87,
+    "Country Count": 10,
+    "Men": 55,
+    "Women": 32,
+    "Country": "au",
+    "Other Names": []
+  },
+  {
+    "City": "Gongju",
+    "People Count": 55,
+    "Country Count": 7,
+    "Men": 55,
+    "Women": 0,
+    "Country": "kr",
+    "Other Names": [
+      "Kongju"
+    ]
+  },
+  {
+    "City": "Graz",
+    "People Count": 4,
+    "Country Count": 1,
+    "Men": 4,
+    "Women": 0,
+    "Country": "at",
+    "Other Names": []
+  },
+  {
+    "City": "Guadalajara",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 1,
+    "Country": "mx",
+    "Other Names": []
+  },
+  {
+    "City": "Guangzhou",
+    "People Count": 52,
+    "Country Count": 7,
+    "Men": 36,
+    "Women": 16,
+    "Country": "cn",
+    "Other Names": [
+      "Guangzhou City"
+    ]
+  },
+  {
+    "City": "Guiyang",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Gunsan",
+    "People Count": 23,
+    "Country Count": 5,
+    "Men": 22,
+    "Women": 1,
+    "Country": "kr",
+    "Other Names": [
+      "Kunsan"
+    ]
+  },
+  {
+    "City": "Gwangju",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "kr",
+    "Other Names": []
+  },
+  {
+    "City": "Gyeongju",
+    "People Count": 45,
+    "Country Count": 9,
+    "Men": 45,
+    "Women": 0,
+    "Country": "kr",
+    "Other Names": [
+      "Kyongju"
+    ]
+  },
+  {
+    "City": "Göteborg",
+    "People Count": 3,
+    "Country Count": 3,
+    "Men": 3,
+    "Women": 0,
+    "Country": "se",
+    "Other Names": [
+      "Ullevi Stadium"
+    ]
+  },
+  {
+    "City": "Ha Long",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "vn",
+    "Other Names": []
+  },
+  {
+    "City": "Hamburg",
+    "People Count": 289,
+    "Country Count": 42,
+    "Men": 185,
+    "Women": 104,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "Hangzhou",
+    "People Count": 56,
+    "Country Count": 7,
+    "Men": 34,
+    "Women": 22,
+    "Country": "cn",
+    "Other Names": [
+      "Qiantang River Green Belt"
+    ]
+  },
+  {
+    "City": "Hannover",
+    "People Count": 82,
+    "Country Count": 16,
+    "Men": 59,
+    "Women": 23,
+    "Country": "de",
+    "Other Names": [
+      "Friedrichswall"
+    ]
+  },
+  {
+    "City": "Harbin",
+    "People Count": 14,
+    "Country Count": 3,
+    "Men": 10,
+    "Women": 4,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Hefei",
+    "People Count": 22,
+    "Country Count": 5,
+    "Men": 15,
+    "Women": 7,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Helsinki",
+    "People Count": 37,
+    "Country Count": 21,
+    "Men": 21,
+    "Women": 16,
+    "Country": "fi",
+    "Other Names": [
+      "Olympiastadion"
+    ]
+  },
+  {
+    "City": "Hengshui",
+    "People Count": 66,
+    "Country Count": 5,
+    "Men": 43,
+    "Women": 23,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Hiroshima",
+    "People Count": 21,
+    "Country Count": 11,
+    "Men": 20,
+    "Women": 1,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Hofu",
+    "People Count": 57,
+    "Country Count": 6,
+    "Men": 51,
+    "Women": 6,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Hong Kong",
+    "People Count": 41,
+    "Country Count": 5,
+    "Men": 27,
+    "Women": 14,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Honolulu",
+    "People Count": 16,
+    "Country Count": 5,
+    "Men": 6,
+    "Women": 10,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Houston",
+    "People Count": 161,
+    "Country Count": 24,
+    "Men": 91,
+    "Women": 70,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Huai'an",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Hula Valley",
+    "People Count": 8,
+    "Country Count": 2,
+    "Men": 7,
+    "Women": 1,
+    "Country": "il",
+    "Other Names": [
+      "Hula Lake Park"
+    ]
+  },
+  {
+    "City": "Huy",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 1,
+    "Women": 3,
+    "Country": "be",
+    "Other Names": []
+  },
+  {
+    "City": "Incheon",
+    "People Count": 24,
+    "Country Count": 5,
+    "Men": 8,
+    "Women": 16,
+    "Country": "kr",
+    "Other Names": []
+  },
+  {
+    "City": "Indianapolis",
+    "People Count": 3,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Istanbul",
+    "People Count": 84,
+    "Country Count": 6,
+    "Men": 38,
+    "Women": 46,
+    "Country": "tr",
+    "Other Names": []
+  },
+  {
+    "City": "Izmir",
+    "People Count": 14,
+    "Country Count": 3,
+    "Men": 9,
+    "Women": 5,
+    "Country": "tr",
+    "Other Names": [
+      "İzmir"
+    ]
+  },
+  {
+    "City": "Jeonju",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "kr",
+    "Other Names": [
+      "Jeonju-si"
+    ]
+  },
+  {
+    "City": "Jersey City",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Jiaxing",
+    "People Count": 6,
+    "Country Count": 4,
+    "Men": 3,
+    "Women": 3,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Jilin",
+    "People Count": 12,
+    "Country Count": 3,
+    "Men": 7,
+    "Women": 5,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Jinan",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Jullundur",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "in",
+    "Other Names": []
+  },
+  {
+    "City": "Jyväskylä",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "fi",
+    "Other Names": [
+      "Rantaraitti"
+    ]
+  },
+  {
+    "City": "Karlsruhe",
+    "People Count": 3,
+    "Country Count": 1,
+    "Men": 3,
+    "Women": 0,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "Kazan",
+    "People Count": 7,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 3,
+    "Country": "ru",
+    "Other Names": []
+  },
+  {
+    "City": "Kisumu",
+    "People Count": 3,
+    "Country Count": 1,
+    "Men": 3,
+    "Women": 0,
+    "Country": "ke",
+    "Other Names": []
+  },
+  {
+    "City": "Kita-Kyushu",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": [
+      "Kitakyushu"
+    ]
+  },
+  {
+    "City": "Kobe",
+    "People Count": 13,
+    "Country Count": 5,
+    "Men": 7,
+    "Women": 6,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Košice",
+    "People Count": 109,
+    "Country Count": 8,
+    "Men": 79,
+    "Women": 30,
+    "Country": "sk",
+    "Other Names": []
+  },
+  {
+    "City": "Kraków",
+    "People Count": 7,
+    "Country Count": 4,
+    "Men": 5,
+    "Women": 2,
+    "Country": "pl",
+    "Other Names": [
+      "Krakow"
+    ]
+  },
+  {
+    "City": "Kuala Lumpur",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "my",
+    "Other Names": []
+  },
+  {
+    "City": "Kumamoto",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": [
+      "Kumamoto Prefecture"
+    ]
+  },
+  {
+    "City": "Kunming",
+    "People Count": 5,
+    "Country Count": 1,
+    "Men": 3,
+    "Women": 2,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Köln",
+    "People Count": 72,
+    "Country Count": 10,
+    "Men": 54,
+    "Women": 18,
+    "Country": "de",
+    "Other Names": [
+      "Cologne"
+    ]
+  },
+  {
+    "City": "La Baule",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 1,
+    "Country": "fr",
+    "Other Names": [
+      "La Baule-Escoublac"
+    ]
+  },
+  {
+    "City": "La Habana",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "cu",
+    "Other Names": [
+      "Havana"
+    ]
+  },
+  {
+    "City": "La Rochelle",
+    "People Count": 38,
+    "Country Count": 3,
+    "Men": 29,
+    "Women": 9,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Lagos",
+    "People Count": 8,
+    "Country Count": 2,
+    "Men": 8,
+    "Women": 0,
+    "Country": "ng",
+    "Other Names": []
+  },
+  {
+    "City": "Lanzhou",
+    "People Count": 25,
+    "Country Count": 3,
+    "Men": 11,
+    "Women": 14,
+    "Country": "cn",
+    "Other Names": [
+      "Lanzhou Prefecture"
+    ]
+  },
+  {
+    "City": "Las Vegas",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 1,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Lausanne",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 1,
+    "Country": "ch",
+    "Other Names": []
+  },
+  {
+    "City": "Leipzig",
+    "People Count": 3,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 1,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "León",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "mx",
+    "Other Names": []
+  },
+  {
+    "City": "Lille",
+    "People Count": 9,
+    "Country Count": 5,
+    "Men": 8,
+    "Women": 1,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Lima",
+    "People Count": 25,
+    "Country Count": 8,
+    "Men": 14,
+    "Women": 11,
+    "Country": "pe",
+    "Other Names": [
+      "Estadio Atlético de la VIDENA"
+    ]
+  },
+  {
+    "City": "Linz",
+    "People Count": 60,
+    "Country Count": 8,
+    "Men": 53,
+    "Women": 7,
+    "Country": "at",
+    "Other Names": []
+  },
+  {
+    "City": "Lisboa",
+    "People Count": 78,
+    "Country Count": 8,
+    "Men": 49,
+    "Women": 29,
+    "Country": "pt",
+    "Other Names": [
+      "Lisbon"
+    ]
+  },
+  {
+    "City": "Ljubljana",
+    "People Count": 107,
+    "Country Count": 8,
+    "Men": 69,
+    "Women": 38,
+    "Country": "si",
+    "Other Names": []
+  },
+  {
+    "City": "London",
+    "People Count": 466,
+    "Country Count": 56,
+    "Men": 247,
+    "Women": 219,
+    "Country": "gb",
+    "Other Names": [
+      "Olympic Stadium",
+      "Tyswik"
+    ]
+  },
+  {
+    "City": "Los Angeles",
+    "People Count": 88,
+    "Country Count": 26,
+    "Men": 47,
+    "Women": 41,
+    "Country": "us",
+    "Other Names": [
+      "Dodger Stadium",
+      "Memorial Coliseum"
+    ]
+  },
+  {
+    "City": "Lyon",
+    "People Count": 12,
+    "Country Count": 5,
+    "Men": 12,
+    "Women": 0,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Maassluis",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "nl",
+    "Other Names": []
+  },
+  {
+    "City": "Macao",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "cn",
+    "Other Names": [
+      "Macau"
+    ]
+  },
+  {
+    "City": "Madrid",
+    "People Count": 83,
+    "Country Count": 6,
+    "Men": 59,
+    "Women": 24,
+    "Country": "es",
+    "Other Names": []
+  },
+  {
+    "City": "Mainz",
+    "People Count": 5,
+    "Country Count": 5,
+    "Men": 4,
+    "Women": 1,
+    "Country": "de",
+    "Other Names": []
+  },
+  {
+    "City": "Manchester",
+    "People Count": 6,
+    "Country Count": 3,
+    "Men": 5,
+    "Women": 1,
+    "Country": "gb",
+    "Other Names": []
+  },
+  {
+    "City": "Marrakech",
+    "People Count": 113,
+    "Country Count": 8,
+    "Men": 86,
+    "Women": 27,
+    "Country": "ma",
+    "Other Names": [
+      "Marrakesh"
+    ]
+  },
+  {
+    "City": "Mazatlán",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 1,
+    "Women": 1,
+    "Country": "mx",
+    "Other Names": []
+  },
+  {
+    "City": "Melbourne",
+    "People Count": 26,
+    "Country Count": 9,
+    "Men": 12,
+    "Women": 14,
+    "Country": "au",
+    "Other Names": [
+      "Cricket Ground"
+    ]
+  },
+  {
+    "City": "Mersin",
+    "People Count": 31,
+    "Country Count": 7,
+    "Men": 23,
+    "Women": 8,
+    "Country": "tr",
+    "Other Names": []
+  },
+  {
+    "City": "Metairie",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Metz",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Mexicali",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "mx",
+    "Other Names": []
+  },
+  {
+    "City": "Miami",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Milano",
+    "People Count": 188,
+    "Country Count": 19,
+    "Men": 130,
+    "Women": 58,
+    "Country": "it",
+    "Other Names": [
+      "Milan"
+    ]
+  },
+  {
+    "City": "Minneapolis",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 1,
+    "Women": 1,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Minsk",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "by",
+    "Other Names": []
+  },
+  {
+    "City": "Mogilyov",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 2,
+    "Country": "by",
+    "Other Names": [
+      "Mahilyow"
+    ]
+  },
+  {
+    "City": "Mombasa",
+    "People Count": 7,
+    "Country Count": 1,
+    "Men": 7,
+    "Women": 0,
+    "Country": "ke",
+    "Other Names": []
+  },
+  {
+    "City": "Monaco",
+    "People Count": 5,
+    "Country Count": 3,
+    "Men": 4,
+    "Women": 1,
+    "Country": "mc",
+    "Other Names": []
+  },
+  {
+    "City": "Monterrey",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 5,
+    "Women": 0,
+    "Country": "mx",
+    "Other Names": []
+  },
+  {
+    "City": "Montréal",
+    "People Count": 9,
+    "Country Count": 6,
+    "Men": 8,
+    "Women": 1,
+    "Country": "ca",
+    "Other Names": [
+      "Olympic Stadium"
+    ]
+  },
+  {
+    "City": "Moskva",
+    "People Count": 36,
+    "Country Count": 12,
+    "Men": 28,
+    "Women": 8,
+    "Country": "ru",
+    "Other Names": [
+      "Lenin Stadium",
+      "Luzhniki Stadion"
+    ]
+  },
+  {
+    "City": "Mumbai",
+    "People Count": 101,
+    "Country Count": 6,
+    "Men": 65,
+    "Women": 36,
+    "Country": "in",
+    "Other Names": []
+  },
+  {
+    "City": "Málaga",
+    "People Count": 61,
+    "Country Count": 9,
+    "Men": 39,
+    "Women": 22,
+    "Country": "es",
+    "Other Names": []
+  },
+  {
+    "City": "München",
+    "People Count": 34,
+    "Country Count": 15,
+    "Men": 18,
+    "Women": 16,
+    "Country": "de",
+    "Other Names": [
+      "Odeonplatz"
+    ]
+  },
+  {
+    "City": "Münster",
+    "People Count": 29,
+    "Country Count": 3,
+    "Men": 22,
+    "Women": 7,
+    "Country": "de",
+    "Other Names": [
+      "Prinzipalmarkt"
+    ]
+  },
+  {
+    "City": "Nagano",
+    "People Count": 36,
+    "Country Count": 7,
+    "Men": 22,
+    "Women": 14,
+    "Country": "jp",
+    "Other Names": [
+      "Nagano Prefecture"
+    ]
+  },
+  {
+    "City": "Nagoya",
+    "People Count": 187,
+    "Country Count": 24,
+    "Men": 2,
+    "Women": 185,
+    "Country": "jp",
+    "Other Names": [
+      "Municipal Mizuho Stadium"
+    ]
+  },
+  {
+    "City": "Nairobi",
+    "People Count": 51,
+    "Country Count": 1,
+    "Men": 40,
+    "Women": 11,
+    "Country": "ke",
+    "Other Names": []
+  },
+  {
+    "City": "Nanchang",
+    "People Count": 20,
+    "Country Count": 4,
+    "Men": 15,
+    "Women": 5,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Nanjing",
+    "People Count": 30,
+    "Country Count": 3,
+    "Men": 13,
+    "Women": 17,
+    "Country": "cn",
+    "Other Names": [
+      "Pukou"
+    ]
+  },
+  {
+    "City": "Nanning",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Napoli",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "it",
+    "Other Names": [
+      "Naples"
+    ]
+  },
+  {
+    "City": "Nashville",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "New Taipei City",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 3,
+    "Country": "tw",
+    "Other Names": []
+  },
+  {
+    "City": "New York",
+    "People Count": 170,
+    "Country Count": 33,
+    "Men": 86,
+    "Women": 84,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Niagara Falls",
+    "People Count": 4,
+    "Country Count": 1,
+    "Men": 4,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Nice",
+    "People Count": 6,
+    "Country Count": 2,
+    "Men": 5,
+    "Women": 1,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Nobeoka",
+    "People Count": 22,
+    "Country Count": 2,
+    "Men": 22,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": [
+      "City Hall"
+    ]
+  },
+  {
+    "City": "Nové Mesto nad Váhom",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "sk",
+    "Other Names": []
+  },
+  {
+    "City": "Nur-Sultan",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "kz",
+    "Other Names": [
+      "Astana"
+    ]
+  },
+  {
+    "City": "Odense",
+    "People Count": 3,
+    "Country Count": 1,
+    "Men": 3,
+    "Women": 0,
+    "Country": "dk",
+    "Other Names": []
+  },
+  {
+    "City": "Oita",
+    "People Count": 125,
+    "Country Count": 16,
+    "Men": 125,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Omsk",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "ru",
+    "Other Names": []
+  },
+  {
+    "City": "Orlando",
+    "People Count": 22,
+    "Country Count": 2,
+    "Men": 10,
+    "Women": 12,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Osaka",
+    "People Count": 340,
+    "Country Count": 32,
+    "Men": 162,
+    "Women": 178,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Otsu",
+    "People Count": 210,
+    "Country Count": 22,
+    "Men": 210,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Ottawa",
+    "People Count": 108,
+    "Country Count": 10,
+    "Men": 67,
+    "Women": 41,
+    "Country": "ca",
+    "Other Names": []
+  },
+  {
+    "City": "Padova",
+    "People Count": 22,
+    "Country Count": 6,
+    "Men": 19,
+    "Women": 3,
+    "Country": "it",
+    "Other Names": [
+      "Province of Padua"
+    ]
+  },
+  {
+    "City": "Palermo",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Pardubice",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "cz",
+    "Other Names": []
+  },
+  {
+    "City": "Paris",
+    "People Count": 495,
+    "Country Count": 50,
+    "Men": 322,
+    "Women": 173,
+    "Country": "fr",
+    "Other Names": [
+      "Stade de France"
+    ]
+  },
+  {
+    "City": "Perm",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 2,
+    "Country": "ru",
+    "Other Names": []
+  },
+  {
+    "City": "Perth",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 2,
+    "Country": "au",
+    "Other Names": []
+  },
+  {
+    "City": "Philadelphia",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 1,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Pittsburgh",
+    "People Count": 3,
+    "Country Count": 3,
+    "Men": 1,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Podgorica",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 0,
+    "Country": "me",
+    "Other Names": []
+  },
+  {
+    "City": "Port Elizabeth",
+    "People Count": 10,
+    "Country Count": 2,
+    "Men": 9,
+    "Women": 1,
+    "Country": "za",
+    "Other Names": [
+      "Gqeberha"
+    ]
+  },
+  {
+    "City": "Porto",
+    "People Count": 36,
+    "Country Count": 4,
+    "Men": 25,
+    "Women": 11,
+    "Country": "pt",
+    "Other Names": []
+  },
+  {
+    "City": "Porto Alegre",
+    "People Count": 13,
+    "Country Count": 4,
+    "Men": 12,
+    "Women": 1,
+    "Country": "br",
+    "Other Names": []
+  },
+  {
+    "City": "Poznan",
+    "People Count": 14,
+    "Country Count": 4,
+    "Men": 11,
+    "Women": 3,
+    "Country": "pl",
+    "Other Names": []
+  },
+  {
+    "City": "Praha",
+    "People Count": 197,
+    "Country Count": 22,
+    "Men": 120,
+    "Women": 77,
+    "Country": "cz",
+    "Other Names": [
+      "Stadion Evžena Rošického"
+    ]
+  },
+  {
+    "City": "Providence",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 4,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Pulford",
+    "People Count": 5,
+    "Country Count": 4,
+    "Men": 2,
+    "Women": 3,
+    "Country": "gb",
+    "Other Names": []
+  },
+  {
+    "City": "Pyongyang",
+    "People Count": 29,
+    "Country Count": 3,
+    "Men": 6,
+    "Women": 23,
+    "Country": "kp",
+    "Other Names": [
+      "P'yŏngyang"
+    ]
+  },
+  {
+    "City": "Qingdao",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Rabat",
+    "People Count": 69,
+    "Country Count": 7,
+    "Men": 45,
+    "Women": 24,
+    "Country": "ma",
+    "Other Names": []
+  },
+  {
+    "City": "Ravenna",
+    "People Count": 11,
+    "Country Count": 4,
+    "Men": 8,
+    "Women": 3,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Reggio Emilia",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 2,
+    "Country": "it",
+    "Other Names": [
+      "Reggio nell'Emilia"
+    ]
+  },
+  {
+    "City": "Reims",
+    "People Count": 57,
+    "Country Count": 11,
+    "Men": 49,
+    "Women": 8,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Riga",
+    "People Count": 13,
+    "Country Count": 2,
+    "Men": 6,
+    "Women": 7,
+    "Country": "lv",
+    "Other Names": []
+  },
+  {
+    "City": "Rio de Janeiro",
+    "People Count": 37,
+    "Country Count": 17,
+    "Men": 15,
+    "Women": 22,
+    "Country": "br",
+    "Other Names": [
+      "Estádio Olímpico"
+    ]
+  },
+  {
+    "City": "Riyadh",
+    "People Count": 52,
+    "Country Count": 5,
+    "Men": 28,
+    "Women": 24,
+    "Country": "sa",
+    "Other Names": []
+  },
+  {
+    "City": "Roma",
+    "People Count": 200,
+    "Country Count": 22,
+    "Men": 141,
+    "Women": 59,
+    "Country": "it",
+    "Other Names": [
+      "Stadio Olimpico"
+    ]
+  },
+  {
+    "City": "Rotterdam",
+    "People Count": 373,
+    "Country Count": 41,
+    "Men": 274,
+    "Women": 99,
+    "Country": "nl",
+    "Other Names": []
+  },
+  {
+    "City": "Sacramento",
+    "People Count": 9,
+    "Country Count": 7,
+    "Men": 7,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Saitama",
+    "People Count": 15,
+    "Country Count": 5,
+    "Men": 0,
+    "Women": 15,
+    "Country": "jp",
+    "Other Names": [
+      "Saitama Prefecture"
+    ]
+  },
+  {
+    "City": "San Antonio",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 2,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "San Diego",
+    "People Count": 25,
+    "Country Count": 7,
+    "Men": 15,
+    "Women": 10,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "San Felice Circeo",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "San Francisco",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "San Sebastián",
+    "People Count": 38,
+    "Country Count": 8,
+    "Men": 28,
+    "Women": 10,
+    "Country": "es",
+    "Other Names": []
+  },
+  {
+    "City": "Santiago de Chile",
+    "People Count": 14,
+    "Country Count": 7,
+    "Men": 10,
+    "Women": 4,
+    "Country": "cl",
+    "Other Names": [
+      "Santiago"
+    ]
+  },
+  {
+    "City": "Santiago de los Caballeros",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "do",
+    "Other Names": [
+      "Monumento De Santiago"
+    ]
+  },
+  {
+    "City": "Sapporo",
+    "People Count": 50,
+    "Country Count": 12,
+    "Men": 26,
+    "Women": 24,
+    "Country": "jp",
+    "Other Names": [
+      "Odori Park"
+    ]
+  },
+  {
+    "City": "Saransk",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "ru",
+    "Other Names": []
+  },
+  {
+    "City": "Senshu",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Seoul",
+    "People Count": 330,
+    "Country Count": 33,
+    "Men": 253,
+    "Women": 77,
+    "Country": "kr",
+    "Other Names": [
+      "Olympic Stadium"
+    ]
+  },
+  {
+    "City": "Sevilla",
+    "People Count": 334,
+    "Country Count": 55,
+    "Men": 220,
+    "Women": 114,
+    "Country": "es",
+    "Other Names": [
+      "La Cartuja"
+    ]
+  },
+  {
+    "City": "Shanghai",
+    "People Count": 117,
+    "Country Count": 13,
+    "Men": 68,
+    "Women": 49,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Shaoxing",
+    "People Count": 2,
+    "Country Count": 2,
+    "Men": 0,
+    "Women": 2,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Shenzhen",
+    "People Count": 22,
+    "Country Count": 5,
+    "Men": 17,
+    "Women": 5,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Shijiazhuang",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Shizuoka",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Siena",
+    "People Count": 47,
+    "Country Count": 13,
+    "Men": 31,
+    "Women": 16,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Singapore",
+    "People Count": 4,
+    "Country Count": 1,
+    "Men": 3,
+    "Women": 1,
+    "Country": "sg",
+    "Other Names": []
+  },
+  {
+    "City": "Sochi",
+    "People Count": 4,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 4,
+    "Country": "ru",
+    "Other Names": []
+  },
+  {
+    "City": "Sofia",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 1,
+    "Women": 2,
+    "Country": "bg",
+    "Other Names": []
+  },
+  {
+    "City": "St. Louis",
+    "People Count": 3,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 3,
+    "Country": "us",
+    "Other Names": [
+      "Saint Louis"
+    ]
+  },
+  {
+    "City": "St. Paul",
+    "People Count": 31,
+    "Country Count": 11,
+    "Men": 18,
+    "Women": 13,
+    "Country": "us",
+    "Other Names": [
+      "Saint Paul"
+    ]
+  },
+  {
+    "City": "St. Petersburg",
+    "People Count": 14,
+    "Country Count": 5,
+    "Men": 7,
+    "Women": 7,
+    "Country": "ru",
+    "Other Names": [
+      "Saint Petersburg"
+    ]
+  },
+  {
+    "City": "Stellenbosch",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "za",
+    "Other Names": []
+  },
+  {
+    "City": "Stockholm",
+    "People Count": 20,
+    "Country Count": 7,
+    "Men": 16,
+    "Women": 4,
+    "Country": "se",
+    "Other Names": []
+  },
+  {
+    "City": "Stuttgart",
+    "People Count": 6,
+    "Country Count": 4,
+    "Men": 5,
+    "Women": 1,
+    "Country": "de",
+    "Other Names": [
+      "Neckarstadion"
+    ]
+  },
+  {
+    "City": "Suzhou",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": [
+      "Suzhou City"
+    ]
+  },
+  {
+    "City": "Swakopmund",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "na",
+    "Other Names": []
+  },
+  {
+    "City": "Sydney",
+    "People Count": 52,
+    "Country Count": 15,
+    "Men": 20,
+    "Women": 32,
+    "Country": "au",
+    "Other Names": [
+      "Olympic Stadium"
+    ]
+  },
+  {
+    "City": "São Paulo",
+    "People Count": 3,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 0,
+    "Country": "br",
+    "Other Names": []
+  },
+  {
+    "City": "Taipei City",
+    "People Count": 29,
+    "Country Count": 7,
+    "Men": 20,
+    "Women": 9,
+    "Country": "tw",
+    "Other Names": []
+  },
+  {
+    "City": "Taiyuan",
+    "People Count": 51,
+    "Country Count": 7,
+    "Men": 34,
+    "Women": 17,
+    "Country": "cn",
+    "Other Names": [
+      "Taiyuan City"
+    ]
+  },
+  {
+    "City": "Tallinn",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 3,
+    "Women": 1,
+    "Country": "ee",
+    "Other Names": []
+  },
+  {
+    "City": "Tel Aviv",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 0,
+    "Country": "il",
+    "Other Names": [
+      "Tel-Aviv"
+    ]
+  },
+  {
+    "City": "Tempe",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 0,
+    "Country": "us",
+    "Other Names": []
+  },
+  {
+    "City": "Tianjin",
+    "People Count": 12,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 10,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Tiberias",
+    "People Count": 36,
+    "Country Count": 5,
+    "Men": 35,
+    "Women": 1,
+    "Country": "il",
+    "Other Names": [
+      "See Genezareth"
+    ]
+  },
+  {
+    "City": "Tokyo",
+    "People Count": 504,
+    "Country Count": 45,
+    "Men": 345,
+    "Women": 159,
+    "Country": "jp",
+    "Other Names": [
+      "National Stadium"
+    ]
+  },
+  {
+    "City": "Torino",
+    "People Count": 97,
+    "Country Count": 16,
+    "Men": 69,
+    "Women": 28,
+    "Country": "it",
+    "Other Names": [
+      "Turin"
+    ]
+  },
+  {
+    "City": "Toronto",
+    "People Count": 151,
+    "Country Count": 14,
+    "Men": 85,
+    "Women": 66,
+    "Country": "ca",
+    "Other Names": []
+  },
+  {
+    "City": "Torreón",
+    "People Count": 10,
+    "Country Count": 2,
+    "Men": 9,
+    "Women": 1,
+    "Country": "mx",
+    "Other Names": []
+  },
+  {
+    "City": "Toulouse",
+    "People Count": 8,
+    "Country Count": 3,
+    "Men": 7,
+    "Women": 1,
+    "Country": "fr",
+    "Other Names": []
+  },
+  {
+    "City": "Treviso",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 1,
+    "Country": "it",
+    "Other Names": [
+      "Province of Treviso"
+    ]
+  },
+  {
+    "City": "Trieste",
+    "People Count": 12,
+    "Country Count": 2,
+    "Men": 11,
+    "Women": 1,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Tunis",
+    "People Count": 2,
+    "Country Count": 1,
+    "Men": 2,
+    "Women": 0,
+    "Country": "tn",
+    "Other Names": []
+  },
+  {
+    "City": "Utrecht",
+    "People Count": 7,
+    "Country Count": 3,
+    "Men": 7,
+    "Women": 0,
+    "Country": "nl",
+    "Other Names": []
+  },
+  {
+    "City": "Uzhgorod",
+    "People Count": 5,
+    "Country Count": 1,
+    "Men": 3,
+    "Women": 2,
+    "Country": "ua",
+    "Other Names": [
+      "Uzhhorod"
+    ]
+  },
+  {
+    "City": "Valencia",
+    "People Count": 402,
+    "Country Count": 60,
+    "Men": 253,
+    "Women": 149,
+    "Country": "es",
+    "Other Names": []
+  },
+  {
+    "City": "Valley Cottage",
+    "People Count": 9,
+    "Country Count": 7,
+    "Men": 6,
+    "Women": 3,
+    "Country": "us",
+    "Other Names": [
+      "Rockland Lake State Park"
+    ]
+  },
+  {
+    "City": "Vantaa",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "fi",
+    "Other Names": []
+  },
+  {
+    "City": "Venezia",
+    "People Count": 88,
+    "Country Count": 13,
+    "Men": 63,
+    "Women": 25,
+    "Country": "it",
+    "Other Names": [
+      "Venice"
+    ]
+  },
+  {
+    "City": "Verona",
+    "People Count": 6,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 2,
+    "Country": "it",
+    "Other Names": []
+  },
+  {
+    "City": "Victoria",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "ca",
+    "Other Names": []
+  },
+  {
+    "City": "Vilnius",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "lt",
+    "Other Names": []
+  },
+  {
+    "City": "Volgograd",
+    "People Count": 4,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 3,
+    "Country": "ru",
+    "Other Names": []
+  },
+  {
+    "City": "Warszawa",
+    "People Count": 68,
+    "Country Count": 8,
+    "Men": 49,
+    "Women": 19,
+    "Country": "pl",
+    "Other Names": [
+      "Warsaw"
+    ]
+  },
+  {
+    "City": "Wexford",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "ie",
+    "Other Names": []
+  },
+  {
+    "City": "Wien",
+    "People Count": 186,
+    "Country Count": 27,
+    "Men": 130,
+    "Women": 56,
+    "Country": "at",
+    "Other Names": [
+      "Vienna"
+    ]
+  },
+  {
+    "City": "Wrocław",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 0,
+    "Women": 1,
+    "Country": "pl",
+    "Other Names": []
+  },
+  {
+    "City": "Wuhan",
+    "People Count": 51,
+    "Country Count": 8,
+    "Men": 30,
+    "Women": 21,
+    "Country": "cn",
+    "Other Names": [
+      "Five Rings Sports Center"
+    ]
+  },
+  {
+    "City": "Wuxi",
+    "People Count": 85,
+    "Country Count": 6,
+    "Men": 53,
+    "Women": 32,
+    "Country": "cn",
+    "Other Names": [
+      "Wuxi City"
+    ]
+  },
+  {
+    "City": "Xi'an",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 2,
+    "Women": 2,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Xiamen",
+    "People Count": 133,
+    "Country Count": 10,
+    "Men": 82,
+    "Women": 51,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Xichang",
+    "People Count": 4,
+    "Country Count": 2,
+    "Men": 4,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": [
+      "Xichang City"
+    ]
+  },
+  {
+    "City": "Xuzhou",
+    "People Count": 13,
+    "Country Count": 2,
+    "Men": 9,
+    "Women": 4,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Yecheon",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "kr",
+    "Other Names": [
+      "Yecheon-gun"
+    ]
+  },
+  {
+    "City": "Yichang",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": []
+  },
+  {
+    "City": "Yingkou",
+    "People Count": 5,
+    "Country Count": 2,
+    "Men": 5,
+    "Women": 0,
+    "Country": "cn",
+    "Other Names": [
+      "Yingkou City"
+    ]
+  },
+  {
+    "City": "Yokohama",
+    "People Count": 28,
+    "Country Count": 12,
+    "Men": 0,
+    "Women": 28,
+    "Country": "jp",
+    "Other Names": []
+  },
+  {
+    "City": "Zagreb",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "hr",
+    "Other Names": [
+      "City of Zagreb"
+    ]
+  },
+  {
+    "City": "Zaragoza",
+    "People Count": 1,
+    "Country Count": 1,
+    "Men": 1,
+    "Women": 0,
+    "Country": "es",
+    "Other Names": []
+  },
+  {
+    "City": "Zhengzhou",
+    "People Count": 20,
+    "Country Count": 5,
+    "Men": 13,
+    "Women": 7,
+    "Country": "cn",
+    "Other Names": [
+      "Zheng-Kai"
+    ]
+  },
+  {
+    "City": "Zürich",
+    "People Count": 52,
+    "Country Count": 14,
+    "Men": 42,
+    "Women": 10,
+    "Country": "ch",
+    "Other Names": [
+      "Letzigrund"
+    ]
+  },
+  {
+    "City": "Łódź",
+    "People Count": 14,
+    "Country Count": 3,
+    "Men": 12,
+    "Women": 2,
+    "Country": "pl",
+    "Other Names": []
   }
 ]
