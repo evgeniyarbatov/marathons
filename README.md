@@ -6,6 +6,8 @@ Covers results listed by World Athletics: 2:12:00 or faster for men, 2:30:00 or 
 
 **Site:** https://evgeniyarbatov.github.io/marathons/
 
+![Sortable table of the fastest and latest winners in each marathon city](docs/screenshot.png)
+
 ## How it works
 
 1. [Kaggle dataset](https://www.kaggle.com/datasets/evgenyarbatov/marathon-running-times) of World Athletics marathon results.
@@ -26,6 +28,8 @@ make test       # unit tests
 make run        # site dev server
 make build      # build site into site/dist
 ```
+
+Pipeline and design decisions: [docs/architecture.md](docs/architecture.md).
 
 ## License
 
