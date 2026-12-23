@@ -1,120 +1,83 @@
 <script setup>
-import axios from 'axios';
+import { computed, nextTick, onMounted, ref, shallowRef, watch } from 'vue'
 
-import MarathonsTable from './components/MarathonsTable.vue'
+import CityTable from './components/CityTable.vue'
+import CityView from './components/CityView.vue'
+import { cityUrl, state } from './lib/viewState'
+
+const data = shallowRef(null)
+const history = shallowRef(null)
+const failed = ref(false)
+let tableScroll = 0
+
+const load = async (name) => {
+  const response = await fetch(`${import.meta.env.BASE_URL}${name}.json`)
+  if (!response.ok) throw new Error(`${name}.json: ${response.status}`)
+  return response.json()
+}
+
+const attempt = async (task) => {
+  try {
+    await task()
+  } catch (error) {
+    failed.value = true
+    console.error('Failed to load marathon data:', error)
+  }
+}
+
+onMounted(() =>
+  attempt(async () => {
+    const [cities, bestTimes, latestTimes, links, coverage] = await Promise.all(
+      ['marathons', 'best_times', 'latest_times', 'links', 'coverage'].map(load),
+    )
+    const latestYear = Number(coverage['Latest Date'].slice(0, 4))
+    data.value = { cities, bestTimes, latestTimes, links, latestYear }
+  }),
+)
+
+const city = computed(() => data.value?.cities.find((c) => c.City === state.city))
+
+watch(
+  () => state.city,
+  async (name, previous) => {
+    if (name && !previous) tableScroll = window.scrollY
+    document.title = name ? `${name} · Marathon Records` : 'Marathon Records'
+    if (name && !history.value) {
+      attempt(async () => {
+        history.value = await load('history')
+      })
+    }
+    await nextTick()
+    if (previous !== undefined) window.scrollTo(0, name ? 0 : tableScroll)
+  },
+  { immediate: true },
+)
+
+const close = (event) => {
+  event.preventDefault()
+  state.city = null
+}
 </script>
 
 <template>
-  <div>
-    <!-- Loading State -->
-    <div v-if="isLoading" class="loading-container">
-      <div class="loading-content">
-        <div class="loading-spinner"></div>
-        <h1>Marathon Records</h1>
-      </div>
-    </div>
-
-    <!-- Main Content -->
-    <div v-else>
-      <main>
-        <div class="wrapper">
-          <MarathonsTable
-            :marathons="marathons"
-            :bestTimes="bestTimes"
-            :latestTimes="latestTimes"
-            :links="links" />
-        </div>
-      </main>
-    </div>
-  </div>
+  <p v-if="failed" role="alert">The marathon data did not load. Reload the page to try again.</p>
+  <p v-else-if="!data || (city && !history)" role="status">Loading results…</p>
+  <template v-else-if="state.city">
+    <p class="back"><a :href="cityUrl(null)" @click="close">← All cities</a></p>
+    <CityView
+      v-if="city"
+      :city="city"
+      :history="history[city.City]"
+      :links="data.links"
+      :latest-year="data.latestYear"
+    />
+    <p v-else>There is no city called “{{ state.city }}” in the dataset.</p>
+  </template>
+  <CityTable v-else v-bind="data" />
 </template>
 
-<script>
-export default {
-  name: 'app',
-  data() {
-    return {
-      marathons: [],
-      bestTimes: [],
-      latestTimes: [],
-      links: {},
-      isLoading: true
-    }
-  },
-  async created() {
-    try {
-      [
-        { data: this.marathons },
-        { data: this.bestTimes },
-        { data: this.latestTimes },
-        { data: this.links },
-      ] = await axios.all([
-        axios.get(`${import.meta.env.BASE_URL}marathons.json`),
-        axios.get(`${import.meta.env.BASE_URL}best_times.json`),
-        axios.get(`${import.meta.env.BASE_URL}latest_times.json`),
-        axios.get(`${import.meta.env.BASE_URL}links.json`),
-      ]);
-    } catch (error) {
-      console.error('Failed to load marathon data:', error);
-    } finally {
-      this.isLoading = false;
-    }
-  },
-}
-</script>
-
 <style scoped>
-/* Loading styles */
-.loading-container {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: var(--color-background);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-}
-
-.loading-content {
-  text-align: center;
-  color: var(--color-heading);
-}
-
-.loading-content h1 {
-  font-size: 2.5rem;
-  font-weight: 700;
-  margin: 1rem 0 0.5rem 0;
-}
-
-.loading-content p {
-  font-size: 1.1rem;
-  opacity: 0.9;
-  margin: 0;
-}
-
-.loading-spinner {
-  width: 50px;
-  height: 50px;
-  border: 3px solid var(--color-border);
-  border-top: 3px solid var(--color-heading);
-  border-radius: 50%;
-  animation: spin 1s linear infinite;
-  margin: 0 auto 1rem auto;
-}
-
-@keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-
-/* Site styles */
-
-.wrapper {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 2rem;
+.back {
+  margin-bottom: 1rem;
 }
 </style>

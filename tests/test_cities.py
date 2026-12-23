@@ -7,10 +7,13 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, os.path.join(ROOT, "scripts"))
+sys.path.insert(
+    0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts")
+)
 
 from cities import Alias, load_aliases, needs_review, resolve_cities, search_names
+
+ROOT = Path(__file__).resolve().parents[1]
 
 ALIASES = [
     Alias("Florence", None, "Firenze", "it"),
@@ -36,7 +39,9 @@ class NeedsReviewTests(unittest.TestCase):
         return needs_review(df, ALIASES, lambda _: {"addresstype": addresstype})
 
     def test_reports_new_venues_but_not_cities(self) -> None:
-        self.assertEqual(self.review(("Oslo", 2026), ("Bislett Stadion", 2026)), ["Bislett Stadion"])
+        self.assertEqual(
+            self.review(("Oslo", 2026), ("Bislett Stadion", 2026)), ["Bislett Stadion"]
+        )
         self.assertEqual(self.review(("Letná", 2026), addresstype="park"), ["Letná"])
 
     def test_reports_known_venue_in_an_unreviewed_year(self) -> None:
@@ -49,7 +54,8 @@ class NeedsReviewTests(unittest.TestCase):
 class SearchNamesTests(unittest.TestCase):
     def test_includes_source_spelling_and_english_name(self) -> None:
         df = resolve_cities(races(("Florence", 2026), ("München", 2026)), ALIASES)
-        names = search_names(df, {"Firenze": "it"}, lambda _: {"name": "Munich"})
+        munich = {"name": "Munich", "address": {"country_code": "de"}}
+        names = search_names(df, {"Firenze": "it"}, lambda _: munich)
         self.assertEqual(names, {"Firenze": ["Florence"], "München": ["Munich"]})
 
 

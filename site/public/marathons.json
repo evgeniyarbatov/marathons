@@ -52,6 +52,7 @@
     "Women": 0,
     "Country": "be",
     "Other Names": [
+      "Antwerp",
       "Berchem"
     ]
   },
@@ -63,6 +64,7 @@
     "Women": 6,
     "Country": "gr",
     "Other Names": [
+      "Athens",
       "Olympic Stadium"
     ]
   },
@@ -161,7 +163,8 @@
     "Women": 3,
     "Country": "ua",
     "Other Names": [
-      "Belaya Tserkov"
+      "Belaya Tserkov",
+      "Bila Tserkva"
     ]
   },
   {
@@ -309,7 +312,9 @@
     "Men": 9,
     "Women": 7,
     "Country": "be",
-    "Other Names": []
+    "Other Names": [
+      "Congolese victims of the Brussels International Exposition"
+    ]
   },
   {
     "City": "Bruxelles",
@@ -935,6 +940,7 @@
     "Women": 0,
     "Country": "kr",
     "Other Names": [
+      "Gongju-si",
       "Kongju"
     ]
   },
@@ -984,6 +990,7 @@
     "Women": 1,
     "Country": "kr",
     "Other Names": [
+      "Gunsan-si",
       "Kunsan"
     ]
   },
@@ -1004,6 +1011,7 @@
     "Women": 0,
     "Country": "kr",
     "Other Names": [
+      "Gyeongju-si",
       "Kyongju"
     ]
   },
@@ -1015,6 +1023,7 @@
     "Women": 0,
     "Country": "se",
     "Other Names": [
+      "Gothenburg",
       "Ullevi Stadium"
     ]
   },
@@ -1044,6 +1053,7 @@
     "Women": 22,
     "Country": "cn",
     "Other Names": [
+      "Hangzhou City",
       "Qiantang River Green Belt"
     ]
   },
@@ -1055,7 +1065,8 @@
     "Women": 23,
     "Country": "de",
     "Other Names": [
-      "Friedrichswall"
+      "Friedrichswall",
+      "Hanover"
     ]
   },
   {
@@ -1526,6 +1537,7 @@
     "Women": 219,
     "Country": "gb",
     "Other Names": [
+      "Greater London",
       "Olympic Stadium",
       "Tyswik"
     ]
@@ -1749,6 +1761,7 @@
     "Women": 1,
     "Country": "ca",
     "Other Names": [
+      "Montreal",
       "Olympic Stadium"
     ]
   },
@@ -1761,7 +1774,8 @@
     "Country": "ru",
     "Other Names": [
       "Lenin Stadium",
-      "Luzhniki Stadion"
+      "Luzhniki Stadion",
+      "Moscow"
     ]
   },
   {
@@ -1790,6 +1804,7 @@
     "Women": 16,
     "Country": "de",
     "Other Names": [
+      "Munich",
       "Odeonplatz"
     ]
   },
@@ -1852,6 +1867,7 @@
     "Women": 17,
     "Country": "cn",
     "Other Names": [
+      "Nanjing City",
       "Pukou"
     ]
   },
@@ -1891,7 +1907,9 @@
     "Men": 2,
     "Women": 3,
     "Country": "tw",
-    "Other Names": []
+    "Other Names": [
+      "Taipei City Council"
+    ]
   },
   {
     "City": "New York",
@@ -2145,6 +2163,7 @@
     "Women": 77,
     "Country": "cz",
     "Other Names": [
+      "Prague",
       "Stadion Evžena Rošického"
     ]
   },
@@ -2261,6 +2280,7 @@
     "Women": 59,
     "Country": "it",
     "Other Names": [
+      "Rome",
       "Stadio Olimpico"
     ]
   },
@@ -2408,7 +2428,8 @@
     "Women": 114,
     "Country": "es",
     "Other Names": [
-      "La Cartuja"
+      "La Cartuja",
+      "Seville"
     ]
   },
   {
@@ -3016,7 +3037,8 @@
     "Women": 10,
     "Country": "ch",
     "Other Names": [
-      "Letzigrund"
+      "Letzigrund",
+      "Zurich"
     ]
   },
   {

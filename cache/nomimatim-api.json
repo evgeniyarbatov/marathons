@@ -10192,5 +10192,329 @@
       "-0.9858577",
       "-0.9857570"
     ]
+  },
+  "Birmingham, Alabama": {
+    "place_id": 344391438,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 111031,
+    "lat": "33.5206824",
+    "lon": "-86.8024326",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "importance": 0.6566727704184678,
+    "addresstype": "city",
+    "name": "Birmingham",
+    "display_name": "Birmingham, Jefferson County, Alabama, United States",
+    "address": {
+      "city": "Birmingham",
+      "county": "Jefferson County",
+      "state": "Alabama",
+      "ISO3166-2-lvl4": "US-AL",
+      "country": "United States",
+      "country_code": "us"
+    },
+    "boundingbox": [
+      "33.3842122",
+      "33.6785907",
+      "-87.1226449",
+      "-86.5783119"
+    ]
+  },
+  "Chemnitz": {
+    "place_id": 131527511,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 62594,
+    "lat": "50.8323531",
+    "lon": "12.9189140",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 12,
+    "importance": 0.647471771320522,
+    "addresstype": "city",
+    "name": "Chemnitz",
+    "display_name": "Chemnitz, Lichtenau, Saxony, Germany",
+    "address": {
+      "city": "Chemnitz",
+      "municipality": "Lichtenau",
+      "state": "Saxony",
+      "ISO3166-2-lvl4": "DE-SN",
+      "country": "Germany",
+      "country_code": "de"
+    },
+    "boundingbox": [
+      "50.7413804",
+      "50.9039182",
+      "12.7275333",
+      "13.0540169"
+    ]
+  },
+  "Edmonton": {
+    "place_id": 375795650,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 2564500,
+    "lat": "53.5462055",
+    "lon": "-113.4912410",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 12,
+    "importance": 0.6868184913620314,
+    "addresstype": "city",
+    "name": "Edmonton",
+    "display_name": "Edmonton, Alberta, Canada",
+    "address": {
+      "city": "Edmonton",
+      "state": "Alberta",
+      "ISO3166-2-lvl4": "CA-AB",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "53.3372558",
+      "53.7162646",
+      "-113.7138411",
+      "-113.2714783"
+    ]
+  },
+  "Glasgow": {
+    "place_id": 275824354,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 11127374,
+    "lat": "55.8611550",
+    "lon": "-4.2501687",
+    "class": "place",
+    "type": "city",
+    "place_rank": 16,
+    "importance": 0.7520825832994846,
+    "addresstype": "city",
+    "name": "Glasgow",
+    "display_name": "Glasgow, Glasgow City, Scotland, G2 1AL, United Kingdom",
+    "address": {
+      "city": "Glasgow",
+      "county": "Glasgow City",
+      "ISO3166-2-lvl6": "GB-GLG",
+      "state": "Scotland",
+      "ISO3166-2-lvl4": "GB-SCT",
+      "postcode": "G2 1AL",
+      "country": "United Kingdom",
+      "country_code": "gb"
+    },
+    "boundingbox": [
+      "55.7011550",
+      "56.0211550",
+      "-4.4101687",
+      "-4.0901687"
+    ]
+  },
+  "Göteborg": {
+    "place_id": 162933047,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 25930131,
+    "lat": "57.7072326",
+    "lon": "11.9670171",
+    "class": "place",
+    "type": "city",
+    "place_rank": 16,
+    "importance": 0.7363129580990815,
+    "addresstype": "city",
+    "name": "Gothenburg",
+    "display_name": "Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden",
+    "address": {
+      "city": "Gothenburg",
+      "municipality": "Göteborgs Stad",
+      "county": "Västra Götaland County",
+      "ISO3166-2-lvl4": "SE-O",
+      "postcode": "411 10",
+      "country": "Sweden",
+      "country_code": "se"
+    },
+    "boundingbox": [
+      "57.5472326",
+      "57.8672326",
+      "11.8070171",
+      "12.1270171"
+    ]
+  },
+  "Helsinki": {
+    "place_id": 436256657,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 34914,
+    "lat": "60.1666204",
+    "lon": "24.9435408",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 15,
+    "importance": 0.7970910377838868,
+    "addresstype": "city",
+    "name": "Helsinki",
+    "display_name": "Helsinki, Helsinki sub-region, Uusimaa, Mainland Finland, Finland",
+    "address": {
+      "city": "Helsinki",
+      "municipality": "Helsinki sub-region",
+      "state": "Uusimaa",
+      "ISO3166-2-lvl4": "FI-18",
+      "region": "Mainland Finland",
+      "country": "Finland",
+      "country_code": "fi"
+    },
+    "boundingbox": [
+      "59.9224860",
+      "60.2978497",
+      "24.7828026",
+      "25.2545116"
+    ]
+  },
+  "Hula Valley": {
+    "place_id": 210180218,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 278474422,
+    "lat": "33.1333330",
+    "lon": "35.6166670",
+    "class": "natural",
+    "type": "valley",
+    "place_rank": 30,
+    "importance": 0.49390885456398614,
+    "addresstype": "natural",
+    "name": "Hula Valley",
+    "display_name": "Hula Valley, 977, Galil Elyon Regional Council, Safed Subdistrict, North District, 1214500, Israel",
+    "address": {
+      "natural": "Hula Valley",
+      "road": "977",
+      "city": "Galil Elyon Regional Council",
+      "state_district": "Safed Subdistrict",
+      "state": "North District",
+      "ISO3166-2-lvl4": "IL-Z",
+      "postcode": "1214500",
+      "country": "Israel",
+      "country_code": "il"
+    },
+    "boundingbox": [
+      "33.1332830",
+      "33.1333830",
+      "35.6166170",
+      "35.6167170"
+    ]
+  },
+  "Jyväskylä": {
+    "place_id": 167407487,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 569407,
+    "lat": "62.2416720",
+    "lon": "25.7495806",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "importance": 0.6207542393680163,
+    "addresstype": "city",
+    "name": "Jyväskylä",
+    "display_name": "Jyväskylä, Jyväskylä sub-region, Central Finland, Mainland Finland, Finland",
+    "address": {
+      "city": "Jyväskylä",
+      "municipality": "Jyväskylä sub-region",
+      "state": "Central Finland",
+      "ISO3166-2-lvl4": "FI-08",
+      "region": "Mainland Finland",
+      "country": "Finland",
+      "country_code": "fi"
+    },
+    "boundingbox": [
+      "61.8392056",
+      "62.4287470",
+      "25.2607866",
+      "26.0513480"
+    ]
+  },
+  "Santiago de los Caballeros": {
+    "place_id": 306902629,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 7380638,
+    "lat": "19.4508468",
+    "lon": "-70.6947386",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 12,
+    "importance": 0.5358252428318324,
+    "addresstype": "city",
+    "name": "Santiago de los Caballeros",
+    "display_name": "Santiago de los Caballeros, Santiago, Dominican Republic",
+    "address": {
+      "city": "Santiago de los Caballeros",
+      "state": "Santiago",
+      "ISO3166-2-lvl4": "DO-25",
+      "country": "Dominican Republic",
+      "country_code": "do"
+    },
+    "boundingbox": [
+      "19.3825118",
+      "19.6509249",
+      "-70.9085232",
+      "-70.6159764"
+    ]
+  },
+  "Stuttgart": {
+    "place_id": 427397219,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 62375,
+    "lat": "48.7784485",
+    "lon": "9.1800132",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 12,
+    "importance": 0.7482923125603024,
+    "addresstype": "city",
+    "name": "Stuttgart",
+    "display_name": "Stuttgart, Baden-Württemberg, Germany",
+    "address": {
+      "city": "Stuttgart",
+      "state": "Baden-Württemberg",
+      "ISO3166-2-lvl4": "DE-BW",
+      "country": "Germany",
+      "country_code": "de"
+    },
+    "boundingbox": [
+      "48.6920188",
+      "48.8663994",
+      "9.0386007",
+      "9.3160228"
+    ]
+  },
+  "Tiberias": {
+    "place_id": 211052176,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 1387273,
+    "lat": "32.7938522",
+    "lon": "35.5328566",
+    "class": "boundary",
+    "type": "administrative",
+    "place_rank": 16,
+    "importance": 0.6365552258268128,
+    "addresstype": "town",
+    "name": "Tiberias",
+    "display_name": "Tiberias, Kinneret Subdistrict, North District, Israel",
+    "address": {
+      "town": "Tiberias",
+      "state_district": "Kinneret Subdistrict",
+      "state": "North District",
+      "ISO3166-2-lvl4": "IL-Z",
+      "country": "Israel",
+      "country_code": "il"
+    },
+    "boundingbox": [
+      "32.7540239",
+      "32.8121535",
+      "35.4952814",
+      "35.5629787"
+    ]
   }
 }

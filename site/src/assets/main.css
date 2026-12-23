@@ -1,9 +1,100 @@
 @import './base.css';
 
+:root {
+  color-scheme: light dark;
+  --color-muted: #5c6670;
+  --color-link: #2461a8;
+  --series-yearly: #257de0;
+  --series-record: #f47230;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: rgba(235, 235, 235, 0.86);
+    --color-muted: #a3a8ad;
+    --color-link: #8ab8f0;
+    --series-yearly: #338ced;
+    --series-record: #e76624;
+  }
+}
+
 body {
-  display: flex;
-  justify-content: center;
-  height: 100vh;
-  margin: 0;
-  padding: 10px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 4rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+strong {
+  font-weight: 600;
+  color: var(--color-heading);
+  line-height: 1.25;
+}
+
+a {
+  color: var(--color-link);
+  text-underline-offset: 2px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input[type='search'],
+select,
+.phone-sort button {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--color-border-hover);
+  border-radius: 6px;
+  background: var(--color-background);
+}
+
+/* iOS zooms the page when a focused field is smaller than 16px. */
+input[type='search'],
+select {
+  font-size: 16px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+.site-header {
+  margin-bottom: 1.5rem;
+}
+
+.site-header h1 {
+  font-size: 2rem;
+}
+
+.site-header .lead {
+  font-size: 1.1rem;
+  color: var(--color-heading);
+}
+
+.site-header .coverage {
+  max-width: 80ch;
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

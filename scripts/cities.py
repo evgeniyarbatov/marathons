@@ -108,9 +108,11 @@ def search_names(
     names: dict[str, list[str]] = {}
     for city, raw in df.groupby("City")["Raw City"]:
         others = set(raw)
-        if city not in reviewed:
-            location = locate(str(city))
-            if location and location.get("name"):
-                others.add(location["name"])
+        location = locate(str(city))
+        # The geocoder can land in another country, where its name is for the wrong place.
+        if location and location["address"].get("country_code") == reviewed.get(
+            str(city), location["address"].get("country_code")
+        ):
+            others.add(location["name"])
         names[str(city)] = sorted(others - {city})
     return names

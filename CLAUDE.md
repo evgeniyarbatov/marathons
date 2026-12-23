@@ -9,9 +9,11 @@ https://evgeniyarbatov.github.io/marathons/ via GitHub Pages.
 ## Key files / entry points
 
 - `Makefile` — pipeline steps: `data` -> `metadata` -> `links` -> `build`.
-- `scripts/metadata.py` — builds `site/public/{marathons,best_times,latest_times}.json` from the raw CSV.
+- `scripts/metadata.py` — builds `site/public/{marathons,best_times,latest_times,history,coverage}.json` from the raw CSV; the site loads `history.json` only when a city is opened.
+- `scripts/cities.py` — maps raw names to cities using `curated/city-aliases.csv` and reports new names that look like venues.
+- `curated/result-notes.csv` — sourced notes shown beside a single result (matched on name, city and date).
 - `scripts/links.py` — builds `site/public/links.json` (Wikipedia lookups per athlete).
-- `site/` — Vue 3 + Vite frontend, prerendered at build time (`site/scripts/prerender.mjs`).
+- `site/` — Vue 3 + Vite frontend, with a static header in `site/index.html` filled from `coverage.json` by `site/vite.config.js`.
 - `.github/workflows/refresh-data.yml` — daily Kaggle pull; commits changed JSON and calls `deploy.yml`.
 - `.github/workflows/deploy.yml` — builds `site/` and publishes to GitHub Pages.
 - `.github/workflows/ci.yml` — tests, pre-commit and site build on PRs and main.
@@ -35,5 +37,7 @@ make build      # build site into site/dist
 - Site is served under `/marathons/` (Vite `base`); fetch public files via `import.meta.env.BASE_URL`, not `/`.
 - `site/public/*.json` and `cache/` are committed on purpose: `links.py` and geocoding only look up entries missing from them.
 - `github-actions[bot]` commits data to `main` daily; pull before pushing.
+- In `curated/city-aliases.csv`, set `year` when a venue name exists in several cities (`Olympic Stadium`); a row mapping a name to itself marks it as reviewed or fixes its country.
+- `coverage.json`'s `Refreshed` date moves only when other data changes, so quiet days produce no commit.
 - Nominatim allows 1 request/second; geocoding failures must raise, never be cached as `None`.
 - Tests: `make test` (unittest, `tests/`); pre-commit runs mypy strict on `tests/` too.

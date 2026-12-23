@@ -19,7 +19,7 @@
 
     <!-- SEO Meta Tags -->
     <title>Marathon Records</title>
-    <meta name="description" content="Marathon world records and best times.">
+    <meta name="description" content="The fastest and latest winners in every marathon city, and how each record fell.">
     <meta name="keywords" content="marathon records, marathon times, best marathon times, world records, running statistics, marathon database, athletic records, men marathon, women marathon">
     <meta name="author" content="Marathon Records Database">
     <meta name="robots" content="index, follow">
@@ -27,7 +27,7 @@
 
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Marathon Records">
-    <meta property="og:description" content="Marathon world records and best times.">
+    <meta property="og:description" content="The fastest and latest winners in every marathon city, and how each record fell.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://evgeniyarbatov.github.io/marathons/">
     <meta property="og:image" content="https://evgeniyarbatov.github.io/marathons/og-image.jpg">
@@ -37,7 +37,7 @@
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Marathon Records">
-    <meta name="twitter:description" content="Marathon world records and best times.">
+    <meta name="twitter:description" content="The fastest and latest winners in every marathon city, and how each record fell.">
     <meta name="twitter:image" content="https://evgeniyarbatov.github.io/marathons/og-image.jpg">
 
     <!-- Additional SEO Tags -->
@@ -87,7 +87,18 @@
     </script>
   </head>
   <body>
-    <div id="app"></div>
+    <header class="site-header">
+      <h1>Marathon Records</h1>
+      <p class="lead">The fastest and latest winners in every marathon city, and how each record fell.</p>
+      <p class="coverage">
+        Covers {{results}} elite results since {{firstYear}}: men who ran {{men}} or faster and women who
+        ran {{women}} or faster. Slower winners are not listed, and most Boston results are missing
+        because its course is not eligible for records. Source: World Athletics all-time lists,
+        <a href="https://www.kaggle.com/datasets/evgenyarbatov/marathon-running-times">via Kaggle</a>.
+        Last refreshed {{refreshed}}.
+      </p>
+    </header>
+    <main id="app"></main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
