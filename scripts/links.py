@@ -8,54 +8,73 @@ import json
 import os
 import sys
 import time
+import zlib
+from datetime import UTC, date, datetime
 from urllib.parse import quote
 
 import requests
 
+MISSES_FILE = "cache/wikipedia-misses.json"
+RECHECK_DAYS = 30
+USER_AGENT = "marathons/1.0 (https://github.com/evgeniyarbatov/marathons)"
+
 
 def search_wikipedia(athlete_name: str) -> str | None:
+    """Return the athlete's page, or None if there is none. Failed requests raise."""
     base_url = "https://en.wikipedia.org/api/rest_v1/page/summary/"
 
-    try:
-        # URL encode the query
-        encoded_query = quote(athlete_name.replace(" ", "_"))
-        url = f"{base_url}{encoded_query}"
+    # URL encode the query
+    encoded_query = quote(athlete_name.replace(" ", "_"))
+    url = f"{base_url}{encoded_query}"
 
-        headers = {"User-Agent": "MarathonRunners"}
+    response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=10)
 
-        response = requests.get(url, headers=headers, timeout=10)
+    if response.status_code == 404:
+        return None
+    response.raise_for_status()
 
-        if response.status_code == 200:
-            data = response.json()
+    data = response.json()
 
-            if data.get("type") == "standard":
-                description = data.get("description", "").lower()
-                extract = data.get("extract", "").lower()
+    if data.get("type") == "standard":
+        description = data.get("description", "").lower()
+        extract = data.get("extract", "").lower()
 
-                athletic_keywords = [
-                    "runner",
-                    "athlete",
-                    "marathon",
-                    "distance",
-                    "olympic",
-                    "championship",
-                ]
+        athletic_keywords = [
+            "runner",
+            "athlete",
+            "marathon",
+            "distance",
+            "olympic",
+            "championship",
+        ]
 
-                if any(
-                    keyword in description or keyword in extract for keyword in athletic_keywords
-                ):
-                    page: str | None = data.get("content_urls", {}).get("desktop", {}).get("page")
-                    return page
-
-        time.sleep(0.1)
-
-    except Exception as e:
-        print(f"Error searching for {athlete_name}: {e}")
+        if any(keyword in description or keyword in extract for keyword in athletic_keywords):
+            page: str | None = data.get("content_urls", {}).get("desktop", {}).get("page")
+            return page
 
     return None
 
 
-def main(input_files: list[str], output_file: str) -> None:
+def load_misses(path: str) -> set[str]:
+    if not os.path.exists(path):
+        return set()
+    with open(path, encoding="utf-8") as file:
+        return set(json.load(file))
+
+
+def save_misses(misses: set[str], path: str) -> None:
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as file:
+        json.dump(sorted(misses), file, indent=2, ensure_ascii=False)
+        file.write("\n")
+
+
+# Derived from the name rather than a stored date, so rechecks don't change the committed cache.
+def is_recheck_day(name: str, today: date) -> bool:
+    return zlib.crc32(name.encode()) % RECHECK_DAYS == today.toordinal() % RECHECK_DAYS
+
+
+def main(input_files: list[str], output_file: str, misses_file: str = MISSES_FILE) -> None:
     """Main function to process marathon JSON data and fetch Wikipedia links."""
 
     # Create output directory if it doesn't exist
@@ -72,6 +91,10 @@ def main(input_files: list[str], output_file: str) -> None:
             print(f"Loaded {len(wikipedia_links)} existing Wikipedia links")
         except Exception as e:
             print(f"Error loading existing file: {e}")
+
+    known_misses = load_misses(misses_file)
+    misses = set(known_misses)
+    today = datetime.now(UTC).date()
 
     processed_athletes = set()
 
@@ -103,12 +126,23 @@ def main(input_files: list[str], output_file: str) -> None:
                     print(f"Skipping {name} (already have link)")
                     continue
 
+                if name in known_misses and not is_recheck_day(name, today):
+                    print(f"Skipping {name} (no page at last check)")
+                    continue
+
                 print(f"Searching Wikipedia for: {name}")
 
-                wikipedia_url = search_wikipedia(name)
+                try:
+                    wikipedia_url = search_wikipedia(name)
+                except requests.RequestException as e:
+                    # Not recorded as a miss, so the next run tries again.
+                    print(f"Error searching for {name}: {e}")
+                    time.sleep(0.2)
+                    continue
 
                 if wikipedia_url:
                     wikipedia_links[name] = wikipedia_url
+                    misses.discard(name)
                     print(f"  ✓ Found: {wikipedia_url}")
 
                     # Save immediately after finding a link
@@ -119,6 +153,7 @@ def main(input_files: list[str], output_file: str) -> None:
                     except Exception as e:
                         print(f"Error saving after finding link: {e}")
                 else:
+                    misses.add(name)
                     print("  ✗ Not found")
 
                 # Be respectful to Wikipedia's servers
@@ -127,6 +162,9 @@ def main(input_files: list[str], output_file: str) -> None:
         except Exception as e:
             print(f"Error reading JSON file {json_file}: {e}")
             continue
+
+    if misses != known_misses:
+        save_misses(misses, misses_file)
 
     # Final save
     try:
