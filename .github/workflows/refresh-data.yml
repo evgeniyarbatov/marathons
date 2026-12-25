@@ -23,7 +23,7 @@ jobs:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
       - id: commit
         run: |
-          if [ -z "$(git status --porcelain -- site/public)" ]; then
+          if [ -z "$(git status --porcelain -- site/public cache)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi

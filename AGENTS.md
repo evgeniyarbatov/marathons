@@ -17,7 +17,7 @@ https://evgeniyarbatov.github.io/marathons/ via GitHub Pages.
 - `.github/workflows/refresh-data.yml` — daily Kaggle pull; commits changed JSON and calls `deploy.yml`.
 - `.github/workflows/deploy.yml` — builds `site/` and publishes to GitHub Pages.
 - `.github/workflows/ci.yml` — tests, pre-commit and site build on PRs and main.
-- `cache/` — committed Nominatim geocoding cache; keeps CI from re-geocoding every city.
+- `cache/` — committed lookup caches: Nominatim geocoding, and athletes without a Wikipedia page (written by `links.py`).
 
 ## How to run
 
@@ -35,7 +35,7 @@ make build      # build site into site/dist
 - Python deps via `uv` (`uv sync`, `uv run`); Node deps in `site/` via `npm`.
 - `make data` requires `KAGGLE_API_TOKEN` (repo secret in CI) or `kaggle auth login` locally.
 - Site is served under `/marathons/` (Vite `base`); fetch public files via `import.meta.env.BASE_URL`, not `/`.
-- `site/public/*.json` and `cache/` are committed on purpose: `links.py` and geocoding only look up entries missing from them.
+- `site/public/*.json` and `cache/` are committed on purpose: `links.py` and geocoding only look up entries missing from them. `links.py` also rechecks each athlete without a page about once every 30 days.
 - `github-actions[bot]` commits data to `main` daily; pull before pushing.
 - In `curated/city-aliases.csv`, set `year` when a venue name exists in several cities (`Olympic Stadium`); a row mapping a name to itself marks it as reviewed or fixes its country.
 - `coverage.json`'s `Refreshed` date moves only when other data changes, so quiet days produce no commit.
