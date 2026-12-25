@@ -15,16 +15,29 @@ const coverageText = () => {
     men: coverage.Slowest.Men,
     women: coverage.Slowest.Women,
     refreshed: refreshed.format(new Date(coverage.Refreshed)),
+    refreshedIso: coverage.Refreshed,
   }
+}
+
+const fillPlaceholders = (template, file) => {
+  const text = coverageText()
+  return template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
+    if (!(key in text)) throw new Error(`Unknown placeholder in ${file}: ${key}`)
+    return text[key]
+  })
 }
 
 const fillCoverage = {
   name: 'fill-coverage',
   transformIndexHtml(html) {
-    const text = coverageText()
-    return html.replace(/\{\{(\w+)\}\}/g, (_, key) => {
-      if (!(key in text)) throw new Error(`Unknown placeholder in index.html: ${key}`)
-      return text[key]
+    return fillPlaceholders(html, 'index.html')
+  },
+  generateBundle() {
+    const template = readFileSync(new URL('./sitemap.xml', import.meta.url), 'utf8')
+    this.emitFile({
+      type: 'asset',
+      fileName: 'sitemap.xml',
+      source: fillPlaceholders(template, 'sitemap.xml'),
     })
   },
 }
