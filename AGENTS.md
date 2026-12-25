@@ -13,7 +13,7 @@ https://evgeniyarbatov.github.io/marathons/ via GitHub Pages.
 - `scripts/cities.py` — maps raw names to cities using `curated/city-aliases.csv` and reports new names that look like venues.
 - `curated/result-notes.csv` — sourced notes shown beside a single result (matched on name, city and date).
 - `scripts/links.py` — builds `site/public/links.json` (Wikipedia lookups per athlete).
-- `site/` — Vue 3 + Vite frontend, with a static header in `site/index.html` filled from `coverage.json` by `site/vite.config.js`.
+- `site/` — Vue 3 + Vite frontend, with a static header and JSON-LD in `site/index.html` and a `site/sitemap.xml` template, all filled from `coverage.json` by `site/vite.config.js`.
 - `.github/workflows/refresh-data.yml` — daily Kaggle pull; commits changed JSON and calls `deploy.yml`.
 - `.github/workflows/deploy.yml` — builds `site/` and publishes to GitHub Pages.
 - `.github/workflows/ci.yml` — tests, pre-commit and site build on PRs and main.
