@@ -15,8 +15,11 @@ def describe(
 ) -> list[str]:
     """What is needed to identify the race behind a name from needs_review."""
     # A venue that moves between cities is reported with its year.
-    with_year = df["Raw City"] + " (" + df["Year"].astype(str) + ")"
-    races = df[(df["Raw City"] == name) | (with_year == name)]
+    matches = [
+        name in (raw, f"{raw} ({year})")
+        for raw, year in zip(df["Raw City"], df["Year"], strict=True)
+    ]
+    races = df[matches]
     fastest = races.sort_values("Time").drop_duplicates("Date").sort_values("Date")
     lines = [f"{name}: {len(races)} results on {len(fastest)} dates"]
     lines += [
