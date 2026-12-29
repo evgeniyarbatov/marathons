@@ -18,6 +18,9 @@ data: setup
 metadata: setup
 	@uv run python scripts/metadata.py $(DATA_DIR)/marathon.csv $(PUBLIC_DIR)
 
+review-names: setup
+	@uv run python scripts/review_names.py $(DATA_DIR)/marathon.csv
+
 links: setup
 	@uv run python scripts/links.py $(PUBLIC_DIR)/latest_times.json $(PUBLIC_DIR)/best_times.json $(PUBLIC_DIR)/links.json
 
@@ -35,9 +38,10 @@ help:
 	@echo "lock      - refresh uv.lock"
 	@echo "data      - download and unzip Kaggle dataset"
 	@echo "metadata  - build the JSON files the site reads"
+	@echo "review-names - list race names that look like venues"
 	@echo "links     - build links.json"
 	@echo "test      - run unit tests"
 	@echo "run       - run site dev server"
 	@echo "build     - build site into site/dist"
 
-.PHONY: setup lock data metadata links test run build help
+.PHONY: setup lock data metadata review-names links test run build help

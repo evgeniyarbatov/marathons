@@ -25,6 +25,7 @@ https://evgeniyarbatov.github.io/marathons/ via GitHub Pages.
 make setup      # uv sync deps
 make data       # download and unzip Kaggle dataset -> data/
 make metadata   # regenerate the JSON files consumed by the site
+make review-names  # race names that look like venues; /review-names proposes aliases
 make links      # regenerate links.json
 make run        # site dev server (npm run dev)
 make build      # build site into site/dist
