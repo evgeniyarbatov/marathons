@@ -41,7 +41,7 @@ make build      # build site into site/dist
 - In `curated/city-aliases.csv`, set `year` when a venue name exists in several cities (`Olympic Stadium`); a row mapping a name to itself marks it as reviewed or fixes its country.
 - `coverage.json`'s `Refreshed` date moves only when other data changes, so quiet days produce no commit.
 - Nominatim allows 1 request/second; geocoding failures must raise, never be cached as `None`.
-- Tests: `make test` (unittest, `tests/`); pre-commit runs mypy strict on `tests/` too.
+- Tests: `make test` (unittest, `tests/`; fails if coverage drops); pre-commit runs mypy strict on `tests/` too.
 
 ## Design principles
 

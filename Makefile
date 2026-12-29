@@ -25,7 +25,8 @@ links: setup
 	@uv run python scripts/links.py $(PUBLIC_DIR)/latest_times.json $(PUBLIC_DIR)/best_times.json $(PUBLIC_DIR)/links.json
 
 test: setup
-	@uv run python -m unittest discover -s tests -p 'test_*.py' -v
+	@uv run coverage run -m unittest discover -s tests -p 'test_*.py' -v
+	@uv run coverage report
 
 run:
 	cd $(SITE_DIR) && npm run dev

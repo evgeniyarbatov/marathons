@@ -24,7 +24,7 @@ make setup      # uv sync deps
 make data       # download Kaggle dataset (needs KAGGLE_API_TOKEN or `kaggle auth login`)
 make metadata   # build the JSON files the site reads
 make links      # build links.json
-make test       # unit tests
+make test       # unit tests and coverage
 make run        # site dev server
 make build      # build site into site/dist
 ```
